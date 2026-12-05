@@ -3,6 +3,7 @@ import {copyClock, findings, weigh} from './reader.mjs';
 import {reading} from './receive.mjs';
 import {load, receiverCSV, save, traceCSV} from './session.mjs';
 import {instructional, mount, step, wordLength} from './tape.mjs';
+import {initHandover} from './handover-ui.mjs';
 
 const $ = id => document.getElementById(id);
 let current = mount(instructional.A, 3);
@@ -94,4 +95,5 @@ file('verify', async blob => {
     message('audit', result, result.includes('contradicts'));
   } finally {bitmap.close();}
 });
+initHandover();
 render();
