@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-05T17:30:09.207Z",
+  "allOk": true,
+  "items": [
+    {
+      "rel": "handoff/original-read.json",
+      "expectedSha256": "4bf4a3fa4a5fd77ead476335607f68afc0b082c252667cb742edc8fe50937a1f",
+      "actualSha256": "4bf4a3fa4a5fd77ead476335607f68afc0b082c252667cb742edc8fe50937a1f",
+      "ok": true
+    },
+    {
+      "rel": "handoff/original-shift-A.json",
+      "expectedSha256": "e0f1af8067a2722eadc25b97cce5c620aac79d3643e7b5cf806b2f749b686890",
+      "actualSha256": "e0f1af8067a2722eadc25b97cce5c620aac79d3643e7b5cf806b2f749b686890",
+      "ok": true
+    },
+    {
+      "rel": "handoff/original-clock.png",
+      "expectedSha256": "7891f1ba93ee20b9abaf0b4fc412a6cb7fad86a13c1e0afcf50478b5127f278d",
+      "actualSha256": "7891f1ba93ee20b9abaf0b4fc412a6cb7fad86a13c1e0afcf50478b5127f278d",
+      "ok": true
+    },
+    {
+      "rel": "handoff/WO-A-02-workorder.json",
+      "expectedSha256": "912b0d29ab81d008b382fd314fca3034b0d7f6850bd2ffe67ff47688fee59602",
+      "actualSha256": "912b0d29ab81d008b382fd314fca3034b0d7f6850bd2ffe67ff47688fee59602",
+      "ok": true
+    },
+    {
+      "rel": "handoff/copy-A2.json",
+      "expectedSha256": "de2584cf1c90e88b42ea18293e855410e73a47783fb1b3b2fbfdff7e536b5c91",
+      "actualSha256": "de2584cf1c90e88b42ea18293e855410e73a47783fb1b3b2fbfdff7e536b5c91",
+      "ok": true
+    },
+    {
+      "rel": "handoff/WO-A-02-readback-reconcile.json",
+      "expectedSha256": "83ce872e116ee40dffddb59da63b248c34db63a45baab8be7d40639575d79995",
+      "actualSha256": "83ce872e116ee40dffddb59da63b248c34db63a45baab8be7d40639575d79995",
+      "ok": true
+    }
+  ]
+}

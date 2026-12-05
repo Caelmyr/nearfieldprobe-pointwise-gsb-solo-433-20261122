@@ -1,0 +1,314 @@
+{
+  "schema": "bit-slip-downstream-run@1",
+  "id": "DS-SPAN2-01",
+  "title": "后道固定销距=跨2刻 trial（挡第6孔，要求两副）",
+  "station": "后道压合机 DS-PRESS（每次只配一种固定销距）",
+  "runAt": "2026-12-05T17:30:09.207Z",
+  "tape": {
+    "copyId": "WO-A-02-WORK-COPY",
+    "workOrderId": "WO-A-02",
+    "master": "11110101",
+    "recomputedHoles": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ]
+  },
+  "localMeasurements": {
+    "block": {
+      "hole": 6,
+      "status": "measured",
+      "source": "现场挡块目视+定位销孔位复核",
+      "measuredAt": "2026-12-05T17:30:09.207Z"
+    },
+    "fixedSpacingSetting": 2,
+    "spacingMeasurement": {
+      "span": 2,
+      "status": "measured",
+      "source": "固定销距档尺读数 2 刻",
+      "measuredAt": "2026-12-05T17:30:09.207Z"
+    }
+  },
+  "requirement": {
+    "requiredConcurrent": 2,
+    "blockHole": 6
+  },
+  "independentEvaluation": {
+    "schema": "bit-slip-downstream@1",
+    "verdict": "release",
+    "reasonCode": "RELEASE",
+    "reasonZh": "核验通过，可以落销压合",
+    "required": 2,
+    "blockHole": 6,
+    "fixedSpan": 2,
+    "realHoles": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "capacity": 2,
+    "placement": [
+      {
+        "id": "AUTO-1-3",
+        "span": 2,
+        "pins": [
+          1,
+          3
+        ],
+        "a": 1,
+        "b": 3
+      },
+      {
+        "id": "AUTO-2-4",
+        "span": 2,
+        "pins": [
+          2,
+          4
+        ],
+        "a": 2,
+        "b": 4
+      }
+    ],
+    "eligibleEdges": [
+      {
+        "a": 1,
+        "b": 3,
+        "span": 2
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "span": 2
+      }
+    ],
+    "at": "2026-12-05T17:30:09.207Z"
+  },
+  "edgeAudit": [
+    {
+      "edge": [
+        1,
+        3
+      ],
+      "span": 2,
+      "open": true,
+      "unblocked": true,
+      "legal": true,
+      "blockers": []
+    },
+    {
+      "edge": [
+        2,
+        4
+      ],
+      "span": 2,
+      "open": true,
+      "unblocked": true,
+      "legal": true,
+      "blockers": []
+    },
+    {
+      "edge": [
+        3,
+        5
+      ],
+      "span": 2,
+      "open": false,
+      "unblocked": true,
+      "legal": false,
+      "blockers": [
+        "第5格无孔"
+      ]
+    },
+    {
+      "edge": [
+        4,
+        6
+      ],
+      "span": 2,
+      "open": true,
+      "unblocked": false,
+      "legal": false,
+      "blockers": [
+        "第6孔被挡"
+      ]
+    },
+    {
+      "edge": [
+        5,
+        7
+      ],
+      "span": 2,
+      "open": false,
+      "unblocked": true,
+      "legal": false,
+      "blockers": [
+        "第5格无孔",
+        "第7格无孔"
+      ]
+    },
+    {
+      "edge": [
+        6,
+        8
+      ],
+      "span": 2,
+      "open": true,
+      "unblocked": false,
+      "legal": false,
+      "blockers": [
+        "第6孔被挡"
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "seq": 1,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "measurement-read",
+      "blockHole": 6,
+      "fixedSpan": 2,
+      "source": "jobs/downstream/local-measurements.json"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "holes-recomputed",
+      "master": "11110101",
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "independent-evaluation",
+      "verdict": "release",
+      "reasonCode": "RELEASE",
+      "capacity": 2
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "pins-dropped",
+      "clamps": [
+        {
+          "id": "AUTO-1-3",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "AUTO-2-4",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ]
+        }
+      ],
+      "pinDrops": [
+        {
+          "clampId": "AUTO-1-3",
+          "fixedSpan": 2,
+          "holes": [
+            1,
+            3
+          ],
+          "dropped": true,
+          "at": "2026-12-05T17:30:09.207Z"
+        },
+        {
+          "clampId": "AUTO-2-4",
+          "fixedSpan": 2,
+          "holes": [
+            2,
+            4
+          ],
+          "dropped": true,
+          "at": "2026-12-05T17:30:09.207Z"
+        }
+      ]
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "press-cycle",
+      "cycle": {
+        "machine": "DS-PRESS-fixed-spacing",
+        "fixedSpan": 2,
+        "pressureMpa": 0.85,
+        "dwellMs": 1400,
+        "strokes": 1
+      },
+      "result": "pressed",
+      "clamps": [
+        "AUTO-1-3",
+        "AUTO-2-4"
+      ]
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "downstream-signoff",
+      "result": "downstream-qualified",
+      "note": "固定跨 2 刻、挡第6孔、2 副夹同时到位"
+    }
+  ],
+  "verdict": "released-and-pressed",
+  "pinDrops": [
+    {
+      "clampId": "AUTO-1-3",
+      "fixedSpan": 2,
+      "holes": [
+        1,
+        3
+      ],
+      "dropped": true,
+      "at": "2026-12-05T17:30:09.207Z"
+    },
+    {
+      "clampId": "AUTO-2-4",
+      "fixedSpan": 2,
+      "holes": [
+        2,
+        4
+      ],
+      "dropped": true,
+      "at": "2026-12-05T17:30:09.207Z"
+    }
+  ],
+  "press": {
+    "at": "2026-12-05T17:30:09.207Z",
+    "cycle": {
+      "machine": "DS-PRESS-fixed-spacing",
+      "fixedSpan": 2,
+      "pressureMpa": 0.85,
+      "dwellMs": 1400,
+      "strokes": 1
+    },
+    "result": "pressed",
+    "clamps": [
+      "AUTO-1-3",
+      "AUTO-2-4"
+    ]
+  },
+  "signoff": {
+    "at": "2026-12-05T17:30:09.207Z",
+    "result": "downstream-qualified",
+    "note": "固定跨 2 刻、挡第6孔、2 副夹同时到位"
+  },
+  "returnReason": "核验放行：固定跨 2 刻可并装 2 副（要求 2），已落销压合"
+}

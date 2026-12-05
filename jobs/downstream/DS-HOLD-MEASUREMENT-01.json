@@ -1,0 +1,92 @@
+{
+  "schema": "bit-slip-downstream-run@1",
+  "id": "DS-HOLD-MEASUREMENT-01",
+  "title": "换型趟次：销距缺测 → 留待补",
+  "station": "后道压合机 DS-PRESS（每次只配一种固定销距）",
+  "runAt": "2026-12-05T17:30:09.207Z",
+  "tape": {
+    "copyId": "WO-A-02-WORK-COPY",
+    "workOrderId": "WO-A-02",
+    "master": "11110101",
+    "recomputedHoles": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ]
+  },
+  "localMeasurements": {
+    "block": {
+      "hole": 6,
+      "status": "measured",
+      "source": "现场挡块目视+定位销孔位复核",
+      "measuredAt": "2026-12-05T17:30:09.207Z"
+    },
+    "fixedSpacingSetting": null,
+    "spacingMeasurement": {
+      "span": null,
+      "status": "missing",
+      "source": "换型后销距档尺未回读",
+      "measuredAt": null
+    }
+  },
+  "requirement": {
+    "requiredConcurrent": 2,
+    "blockHole": 6
+  },
+  "independentEvaluation": {
+    "schema": "bit-slip-downstream@1",
+    "verdict": "pending",
+    "reasonCode": "MEASUREMENT_MISSING",
+    "reasonZh": "现场挡孔或销距测量缺项，留待补测",
+    "missing": [
+      "fixedSpan"
+    ],
+    "required": 2,
+    "at": "2026-12-05T17:30:09.207Z"
+  },
+  "edgeAudit": null,
+  "audit": [
+    {
+      "seq": 1,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "measurement-read",
+      "blockHole": 6,
+      "fixedSpan": null,
+      "source": "jobs/downstream/local-measurements.json"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "holes-recomputed",
+      "master": "11110101",
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "independent-evaluation",
+      "verdict": "pending",
+      "reasonCode": "MEASUREMENT_MISSING"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "held-for-supplement",
+      "missing": [
+        "fixedSpan"
+      ]
+    }
+  ],
+  "verdict": "pending",
+  "returnReason": "现场挡孔或销距测量缺项，留待补测：缺 fixedSpan；本趟留待补测，不落销不压合"
+}

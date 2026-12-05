@@ -1,0 +1,49 @@
+{
+  "schema": "bit-slip-custom-readback@1",
+  "specimenId": "SPEC-A2-ALT-P3",
+  "label": "另一做法复验件 P={3}",
+  "workOrderDir": "02-wo-a01-alt-p3",
+  "runAt": "2026-12-05T17:30:09.110Z",
+  "fixture": "原台 Custom punch（index.html 中 Fixture=custom）",
+  "master": "10110101",
+  "passes": {
+    "pass1OriginalClockGate3": {
+      "png": "02-wo-a01-alt-p3/readback/pass1-gate3-clock.png",
+      "csv": "02-wo-a01-alt-p3/readback/pass1-gate3-clock-trace.csv",
+      "verdict": "Native plate agrees with the selected recording."
+    },
+    "pass2AnotherPassGate7": {
+      "png": "02-wo-a01-alt-p3/readback/pass2-gate7-clock.png",
+      "csv": "02-wo-a01-alt-p3/readback/pass2-gate7-clock-trace.csv",
+      "verdict": "Native plate agrees with the selected recording."
+    }
+  },
+  "reconcile": {
+    "missedCell": 3,
+    "originalGate": 3,
+    "secondPassGate": 7,
+    "pass1MissedSamples": [
+      3
+    ],
+    "pass2MissedSamples": [
+      7
+    ],
+    "missedCellRead": {
+      "pass1Sample": null,
+      "pass2Sample": "1",
+      "actualPatternBit": "1",
+      "truthfulSecondPass": true
+    },
+    "unionConfirmedPattern": "10110101",
+    "actualMaster": "10110101",
+    "reconciles": true,
+    "confirmedHoles": [
+      1,
+      3,
+      4,
+      6,
+      8
+    ]
+  },
+  "oldBenchVerify": "在 index.html 的 Originals 区选择 Plate type=Clock，用 Check original PNG 上传 pass1-gate3-clock.png 即显示 Native plate agrees"
+}

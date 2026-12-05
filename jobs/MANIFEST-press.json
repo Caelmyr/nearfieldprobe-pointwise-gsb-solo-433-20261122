@@ -1,0 +1,541 @@
+{
+  "schema": "bit-slip-job-manifest@1",
+  "generatedAt": "2026-12-05T17:30:09.152Z",
+  "root": "/workspace/jobs",
+  "fileCount": 56,
+  "files": [
+    {
+      "rel": "00-original-A/clock-trace.csv",
+      "role": "clock-trace-csv",
+      "bytes": 141,
+      "sha256": "af097ed1a642bbd62c6d1cc6e8aae798c95a03816e43429d5824102bc78d2948",
+      "writtenAt": "2026-12-05T17:30:09.119Z"
+    },
+    {
+      "rel": "00-original-A/clock.png",
+      "role": "original-clock-plate-png",
+      "bytes": 101,
+      "sha256": "7891f1ba93ee20b9abaf0b4fc412a6cb7fad86a13c1e0afcf50478b5127f278d",
+      "writtenAt": "2026-12-05T17:30:09.121Z"
+    },
+    {
+      "rel": "00-original-A/original-read.json",
+      "role": "original-actual-read",
+      "bytes": 1946,
+      "sha256": "4bf4a3fa4a5fd77ead476335607f68afc0b082c252667cb742edc8fe50937a1f",
+      "writtenAt": "2026-12-05T17:30:09.122Z"
+    },
+    {
+      "rel": "00-original-A/receiver.csv",
+      "role": "receiver-csv",
+      "bytes": 68,
+      "sha256": "390a3e0fb7f6e27150f49859470a2e36719859f117dec50ae449b07b5434efeb",
+      "writtenAt": "2026-12-05T17:30:09.118Z"
+    },
+    {
+      "rel": "00-original-A/receiver.png",
+      "role": "original-receiver-plate-png",
+      "bytes": 92,
+      "sha256": "9895195b78f0f7d594a0476fc78294d60e66523d768d0ffc23f4d4c9cfc964cf",
+      "writtenAt": "2026-12-05T17:30:09.121Z"
+    },
+    {
+      "rel": "00-original-A/shift-A.json",
+      "role": "original-shift-bit-slip@1",
+      "bytes": 4950,
+      "sha256": "e0f1af8067a2722eadc25b97cce5c620aac79d3643e7b5cf806b2f749b686890",
+      "writtenAt": "2026-12-05T17:30:09.117Z"
+    },
+    {
+      "rel": "00-original-A/tape-code.txt",
+      "role": "tape-code",
+      "bytes": 35,
+      "sha256": "95ae9c908a14ac6ecc9b899e81fdce3ba58468e6823eaf8b7b651ff6daad3c62",
+      "writtenAt": "2026-12-05T17:30:09.121Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/clamp-attempts.csv",
+      "role": "clamp-attempts-csv",
+      "bytes": 314,
+      "sha256": "1481c447ae328a8d618268e1cd975d5681b42bf77ee79aef6ce9989a5990fe4b",
+      "writtenAt": "2026-12-05T17:30:09.138Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/contention-attempt.json",
+      "role": "contention-visible-rejection",
+      "bytes": 1530,
+      "sha256": "af112da923c2f0e9bd03528f5535a9df281b50adeb74b7ba77010a1c3d93bb14",
+      "writtenAt": "2026-12-05T17:30:09.137Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/plan-selection.json",
+      "role": "workbench-plan-selection",
+      "bytes": 66470,
+      "sha256": "f484fef6b8c720dd1c855139a3016a061f29a53a74160e2dbba4a01f6eb41700",
+      "writtenAt": "2026-12-05T17:30:09.136Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/press-record.json",
+      "role": "press-record-json",
+      "bytes": 5684,
+      "sha256": "7dd59b4ec91c9eaa67eec78371fe5b9d3958ada40d36e530be9e6c32279e55a6",
+      "writtenAt": "2026-12-05T17:30:09.139Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/punch-ledger.csv",
+      "role": "punch-ledger-csv",
+      "bytes": 117,
+      "sha256": "23bd00d4d8b5d6c7c7775e0cdad9acdd023b8cc61e986019a293134115561e9b",
+      "writtenAt": "2026-12-05T17:30:09.138Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/readback/pass1-gate3-clock-trace.csv",
+      "role": "clock-trace-csv",
+      "bytes": 141,
+      "sha256": "5c39181760ffb0daea729635d1ea483e8d5a700b0765aec7e73fff0da05815eb",
+      "writtenAt": "2026-12-05T17:30:09.140Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/readback/pass1-gate3-clock.png",
+      "role": "custom-clock-plate-png",
+      "bytes": 103,
+      "sha256": "6f5ec894f43b5a80923328f269ecf4363ee37cd9686bd9374d973fd54cd7d83d",
+      "writtenAt": "2026-12-05T17:30:09.140Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/readback/pass1-gate3-plate-check.json",
+      "role": "json-record",
+      "bytes": 304,
+      "sha256": "619b15fee7c181bf687acfc550366a5c6a8683a77dfbce69fd4cf2d31103a04d",
+      "writtenAt": "2026-12-05T17:30:09.140Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/readback/pass2-gate7-clock-trace.csv",
+      "role": "clock-trace-csv",
+      "bytes": 145,
+      "sha256": "edd4882eca4e4280b07fb03eee0e3c4678ce7d368e3562814cb43683fa29debd",
+      "writtenAt": "2026-12-05T17:30:09.141Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/readback/pass2-gate7-clock.png",
+      "role": "custom-clock-plate-png",
+      "bytes": 103,
+      "sha256": "51c66224dbc39a15d13830d4b0ba66b20b7e9205102a1d4443f5bf98f0d4d8f4",
+      "writtenAt": "2026-12-05T17:30:09.141Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/readback/pass2-gate7-plate-check.json",
+      "role": "json-record",
+      "bytes": 304,
+      "sha256": "c029a8788150feb78e8f03441ac513716ef0f97ca04b9e14861bc18d2dd16ee3",
+      "writtenAt": "2026-12-05T17:30:09.141Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/readback/readback-reconcile.json",
+      "role": "custom-punch-readback",
+      "bytes": 1468,
+      "sha256": "42dd1b0b0a5a6af69d13c88d89ee3cab5d0c40ff279d5690a80e5c1a44347494",
+      "writtenAt": "2026-12-05T17:30:09.142Z"
+    },
+    {
+      "rel": "01-wo-a01-one-clamp/workorder.json",
+      "role": "signed-work-order-json",
+      "bytes": 8439,
+      "sha256": "f347eaebe190f5e72eb76dc766ad16e9039e7ecaed1d33fd0ac13592e3077290",
+      "writtenAt": "2026-12-05T17:30:09.138Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/alt-choice.json",
+      "role": "alternative-tradeoff-record",
+      "bytes": 811,
+      "sha256": "865f4180c7e4e73b04d361c69f8d37a9ef13a03a9fa5c9e8df65fed14af5f0d3",
+      "writtenAt": "2026-12-05T17:30:09.142Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/clamp-attempts.csv",
+      "role": "clamp-attempts-csv",
+      "bytes": 297,
+      "sha256": "a9a6ce3b0c6046d1ecf28f40b52a57e5db988a20be7d5b9284daee655a17319d",
+      "writtenAt": "2026-12-05T17:30:09.143Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/contention-demo.json",
+      "role": "shared-hole-contention-evidence",
+      "bytes": 1376,
+      "sha256": "6e70c63a4a2fda965c606e84339b3b25bde6f74b4e11d144d8d7d7ce65f04098",
+      "writtenAt": "2026-12-05T17:30:09.142Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/press-record.json",
+      "role": "press-record-json",
+      "bytes": 5615,
+      "sha256": "2aa7ea70608c3f1a04b31c726662f2e7a33bc95d03ff14eb7950b189e93b89aa",
+      "writtenAt": "2026-12-05T17:30:09.143Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/punch-ledger.csv",
+      "role": "punch-ledger-csv",
+      "bytes": 117,
+      "sha256": "76416649bb3d33aa5868086cc0865fd4bd223e372b1a38530647b38537af006f",
+      "writtenAt": "2026-12-05T17:30:09.143Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/readback/pass1-gate3-clock-trace.csv",
+      "role": "clock-trace-csv",
+      "bytes": 141,
+      "sha256": "af097ed1a642bbd62c6d1cc6e8aae798c95a03816e43429d5824102bc78d2948",
+      "writtenAt": "2026-12-05T17:30:09.144Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/readback/pass1-gate3-clock.png",
+      "role": "custom-clock-plate-png",
+      "bytes": 101,
+      "sha256": "3d7ba67bd9cf9aa46ea9f15548601cdd63f04fc4a718bab5c4d9fdc325ca6b65",
+      "writtenAt": "2026-12-05T17:30:09.144Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/readback/pass1-gate3-plate-check.json",
+      "role": "json-record",
+      "bytes": 304,
+      "sha256": "e82bff17f0dc4e260502ba613b0e86335a80de6c56e3957a851b9c37e3694f15",
+      "writtenAt": "2026-12-05T17:30:09.144Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/readback/pass2-gate7-clock-trace.csv",
+      "role": "clock-trace-csv",
+      "bytes": 145,
+      "sha256": "24391cde5d2e69ba04d6fc46f736d020cd649a1f086769036c48553f54c3da9a",
+      "writtenAt": "2026-12-05T17:30:09.145Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/readback/pass2-gate7-clock.png",
+      "role": "custom-clock-plate-png",
+      "bytes": 102,
+      "sha256": "cc009b4f9f45a63d638983620ea7d991c23819cde6d2b9fd4a62749a0239c898",
+      "writtenAt": "2026-12-05T17:30:09.145Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/readback/pass2-gate7-plate-check.json",
+      "role": "json-record",
+      "bytes": 304,
+      "sha256": "9c303d7e20569aa3f91d7e508bfeed8747eed286f70b42482a0795751648f58f",
+      "writtenAt": "2026-12-05T17:30:09.145Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/readback/readback-reconcile.json",
+      "role": "custom-punch-readback",
+      "bytes": 1452,
+      "sha256": "a9484e10bb102cd81442dea63145d813b0c4b856946160fb24e8326a5b3321e1",
+      "writtenAt": "2026-12-05T17:30:09.145Z"
+    },
+    {
+      "rel": "02-wo-a01-alt-p3/workorder.json",
+      "role": "signed-work-order-json",
+      "bytes": 8376,
+      "sha256": "b267989d1299c13b866c544f8ee7431d7fad2b9f4f60a58b79d52714c1cdc81e",
+      "writtenAt": "2026-12-05T17:30:09.143Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/checkpoints/01-after-first-punch-cell-2.json",
+      "role": "checkpoint-after-first-punch",
+      "bytes": 3268,
+      "sha256": "b99e3ecaeba33e061730f67e87b837062304e917b4efc6962933007351aa7230",
+      "writtenAt": "2026-12-05T17:30:09.147Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/clamp-attempts.csv",
+      "role": "clamp-attempts-csv",
+      "bytes": 198,
+      "sha256": "eb1081a4147be9259720430f55a50423e799ef5f9aa4c7310be9fe701e1a5982",
+      "writtenAt": "2026-12-05T17:30:09.149Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/copy-A2.json",
+      "role": "signed-working-copy",
+      "bytes": 557,
+      "sha256": "de2584cf1c90e88b42ea18293e855410e73a47783fb1b3b2fbfdff7e536b5c91",
+      "writtenAt": "2026-12-05T17:30:09.149Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/plan-selection.json",
+      "role": "workbench-plan-selection-hardline",
+      "bytes": 57230,
+      "sha256": "1c5c654e88ec8ff2af47b9300ed9dae79917f9abf0268eeacb7d84876c66db0d",
+      "writtenAt": "2026-12-05T17:30:09.147Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/press-record.json",
+      "role": "press-record-json",
+      "bytes": 6936,
+      "sha256": "5dd36f72da812b7c71123c6ae20590b5277cb7de15271705c6e65b0d3713e5c9",
+      "writtenAt": "2026-12-05T17:30:09.149Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/punch-ledger.csv",
+      "role": "punch-ledger-csv",
+      "bytes": 169,
+      "sha256": "9af1bff32c83dcf7983d3054ac748671abf214ba952b4758079b266ebe24efa9",
+      "writtenAt": "2026-12-05T17:30:09.149Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/readback/pass1-gate3-clock-trace.csv",
+      "role": "clock-trace-csv",
+      "bytes": 141,
+      "sha256": "5c39181760ffb0daea729635d1ea483e8d5a700b0765aec7e73fff0da05815eb",
+      "writtenAt": "2026-12-05T17:30:09.150Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/readback/pass1-gate3-clock.png",
+      "role": "custom-clock-plate-png",
+      "bytes": 99,
+      "sha256": "7babe148e4e4213f1a42cfd578648c92171b5f27226c77a31cf2179d1283eebe",
+      "writtenAt": "2026-12-05T17:30:09.150Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/readback/pass1-gate3-plate-check.json",
+      "role": "json-record",
+      "bytes": 304,
+      "sha256": "ba8156cfd9699d531aec0ca96729919e4b2664f01f1375f5228ca87977d42455",
+      "writtenAt": "2026-12-05T17:30:09.150Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/readback/pass2-gate7-clock-trace.csv",
+      "role": "clock-trace-csv",
+      "bytes": 145,
+      "sha256": "993c4455ddaeaccc5dec1b8ebd8a959ae7504aaacf52ec0ea466566e471728bb",
+      "writtenAt": "2026-12-05T17:30:09.151Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/readback/pass2-gate7-clock.png",
+      "role": "custom-clock-plate-png",
+      "bytes": 99,
+      "sha256": "687e1f8410b9fc7292a18cf82dfd7a6f451c7817ad1f4b476dc29bbb7822f0dc",
+      "writtenAt": "2026-12-05T17:30:09.151Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/readback/pass2-gate7-plate-check.json",
+      "role": "json-record",
+      "bytes": 304,
+      "sha256": "b6141dbc244065bdebde9d6837862aee197995fdc688a8e6ee4e7975674deac7",
+      "writtenAt": "2026-12-05T17:30:09.151Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/readback/readback-reconcile.json",
+      "role": "custom-punch-readback",
+      "bytes": 1487,
+      "sha256": "83ce872e116ee40dffddb59da63b248c34db63a45baab8be7d40639575d79995",
+      "writtenAt": "2026-12-05T17:30:09.151Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/reopen-record.json",
+      "role": "save-reopen-resume-record",
+      "bytes": 537,
+      "sha256": "005b334edcd6839337a6b74756d7157f35ad018cd7550f6b5e930df90bb9ee07",
+      "writtenAt": "2026-12-05T17:30:09.148Z"
+    },
+    {
+      "rel": "03-wo-a02-two-clamps/workorder.json",
+      "role": "signed-work-order-json",
+      "bytes": 9954,
+      "sha256": "912b0d29ab81d008b382fd314fca3034b0d7f6850bd2ffe67ff47688fee59602",
+      "writtenAt": "2026-12-05T17:30:09.149Z"
+    },
+    {
+      "rel": "execution-summary.json",
+      "role": "run-summary",
+      "bytes": 2799,
+      "sha256": "760cef27e6777b44e30e4814b3fe17c705a9fc9d2326ac9ee1072b7e1da154da",
+      "writtenAt": "2026-12-05T17:30:09.152Z"
+    },
+    {
+      "rel": "handoff/copy-A2.json",
+      "role": "handoff-copy",
+      "bytes": 557,
+      "sha256": "de2584cf1c90e88b42ea18293e855410e73a47783fb1b3b2fbfdff7e536b5c91",
+      "writtenAt": "2026-12-05T17:30:09.152Z"
+    },
+    {
+      "rel": "handoff/handoff-manifest.json",
+      "role": "handoff-manifest",
+      "bytes": 2401,
+      "sha256": "8ff9078d9d8d95c213f9c1b345aee47497aed4875f836d8f98ffbcf3d3da61e5",
+      "writtenAt": "2026-12-05T17:30:09.152Z"
+    },
+    {
+      "rel": "handoff/original-clock.png",
+      "role": "handoff-binary",
+      "bytes": 101,
+      "sha256": "7891f1ba93ee20b9abaf0b4fc412a6cb7fad86a13c1e0afcf50478b5127f278d",
+      "writtenAt": "2026-12-05T17:30:09.152Z"
+    },
+    {
+      "rel": "handoff/original-read.json",
+      "role": "handoff-copy",
+      "bytes": 1946,
+      "sha256": "4bf4a3fa4a5fd77ead476335607f68afc0b082c252667cb742edc8fe50937a1f",
+      "writtenAt": "2026-12-05T17:30:09.151Z"
+    },
+    {
+      "rel": "handoff/original-shift-A.json",
+      "role": "handoff-copy",
+      "bytes": 4950,
+      "sha256": "e0f1af8067a2722eadc25b97cce5c620aac79d3643e7b5cf806b2f749b686890",
+      "writtenAt": "2026-12-05T17:30:09.151Z"
+    },
+    {
+      "rel": "handoff/WO-A-02-readback-reconcile.json",
+      "role": "handoff-copy",
+      "bytes": 1487,
+      "sha256": "83ce872e116ee40dffddb59da63b248c34db63a45baab8be7d40639575d79995",
+      "writtenAt": "2026-12-05T17:30:09.152Z"
+    },
+    {
+      "rel": "handoff/WO-A-02-workorder.json",
+      "role": "handoff-copy",
+      "bytes": 9954,
+      "sha256": "912b0d29ab81d008b382fd314fca3034b0d7f6850bd2ffe67ff47688fee59602",
+      "writtenAt": "2026-12-05T17:30:09.152Z"
+    }
+  ],
+  "summary": {
+    "runAt": "2026-12-05T17:30:09.110Z",
+    "out": "/workspace/jobs",
+    "phases": {
+      "original": {
+        "holes": [
+          1,
+          4,
+          6,
+          8
+        ],
+        "closed": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "missClock": 3,
+        "readout": 1,
+        "clockCheck": "Native plate agrees with the selected recording.",
+        "receiverCheck": "Native plate agrees with the selected recording.",
+        "code": "BSLIP/A/10010101/G3/gsb_solo_433_2",
+        "shiftSha256": "e0f1af8067a2722eadc25b97cce5c620aac79d3643e7b5cf806b2f749b686890"
+      },
+      "wo1": {
+        "workOrder": "WO-A-01",
+        "punches": [
+          2
+        ],
+        "master": "11010101",
+        "holes": [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejectedAttemptCodes": [
+          "HOLE_BLOCKED",
+          "SHARED_HOLE"
+        ],
+        "installed": [
+          {
+            "id": "K1",
+            "span": 2,
+            "pins": [
+              2,
+              4
+            ]
+          }
+        ],
+        "pressedAt": "2026-12-05T17:30:09.110Z",
+        "readbackReconciles": true
+      },
+      "alt": {
+        "workOrder": "WO-A-ALT-01",
+        "punches": [
+          3
+        ],
+        "master": "10110101",
+        "holes": [
+          1,
+          3,
+          4,
+          6,
+          8
+        ],
+        "contentionCodes": [
+          "SHARED_HOLE"
+        ],
+        "contentionSharedHole": 3,
+        "installed": [
+          {
+            "id": "C5",
+            "span": 5,
+            "pins": [
+              3,
+              8
+            ]
+          }
+        ],
+        "readbackReconciles": true,
+        "cell3SecondPass": {
+          "pass1Sample": null,
+          "pass2Sample": "1",
+          "actualPatternBit": "1",
+          "truthfulSecondPass": true
+        }
+      },
+      "wo2": {
+        "workOrder": "WO-A-02",
+        "punches": [
+          2,
+          3
+        ],
+        "master": "11110101",
+        "holes": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        "checkpoint": "03-wo-a02-two-clamps/checkpoints/01-after-first-punch-cell-2.json",
+        "checkpointSha256": "b99e3ecaeba33e061730f67e87b837062304e917b4efc6962933007351aa7230",
+        "reopenVerified": true,
+        "installed": [
+          {
+            "id": "K1",
+            "span": 2,
+            "pins": [
+              2,
+              4
+            ]
+          },
+          {
+            "id": "K2",
+            "span": 5,
+            "pins": [
+              3,
+              8
+            ]
+          }
+        ],
+        "pressedAt": "2026-12-05T17:30:09.110Z",
+        "signedAt": "2026-12-05T17:30:09.110Z",
+        "readbackReconciles": true,
+        "cell3SecondPass": {
+          "pass1Sample": null,
+          "pass2Sample": "1",
+          "actualPatternBit": "1",
+          "truthfulSecondPass": true
+        }
+      },
+      "handoff": {
+        "dir": "handoff",
+        "items": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "schema": "bit-slip-downstream-run@1",
+  "id": "DS-SPAN5-01",
+  "title": "后道固定销距=跨5刻 trial（挡第6孔，要求两副）",
+  "station": "后道压合机 DS-PRESS（每次只配一种固定销距）",
+  "runAt": "2026-12-05T17:30:09.207Z",
+  "tape": {
+    "copyId": "WO-A-02-WORK-COPY",
+    "workOrderId": "WO-A-02",
+    "master": "11110101",
+    "recomputedHoles": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ]
+  },
+  "localMeasurements": {
+    "block": {
+      "hole": 6,
+      "status": "measured",
+      "source": "现场挡块目视+定位销孔位复核",
+      "measuredAt": "2026-12-05T17:30:09.207Z"
+    },
+    "fixedSpacingSetting": 5,
+    "spacingMeasurement": {
+      "span": 5,
+      "status": "measured",
+      "source": "固定销距档尺读数 5 刻",
+      "measuredAt": "2026-12-05T17:30:09.207Z"
+    }
+  },
+  "requirement": {
+    "requiredConcurrent": 2,
+    "blockHole": 6
+  },
+  "independentEvaluation": {
+    "schema": "bit-slip-downstream@1",
+    "verdict": "reject",
+    "reasonCode": "INSUFFICIENT_CLAMPS",
+    "reasonZh": "该固定销距下能同时到位的夹数不足",
+    "required": 2,
+    "blockHole": 6,
+    "fixedSpan": 5,
+    "realHoles": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "capacity": 1,
+    "placement": [
+      {
+        "id": "AUTO-3-8",
+        "span": 5,
+        "pins": [
+          3,
+          8
+        ],
+        "a": 3,
+        "b": 8
+      }
+    ],
+    "eligibleEdges": [
+      {
+        "a": 3,
+        "b": 8,
+        "span": 5
+      }
+    ],
+    "at": "2026-12-05T17:30:09.207Z"
+  },
+  "edgeAudit": [
+    {
+      "edge": [
+        1,
+        6
+      ],
+      "span": 5,
+      "open": true,
+      "unblocked": false,
+      "legal": false,
+      "blockers": [
+        "第6孔被挡"
+      ]
+    },
+    {
+      "edge": [
+        2,
+        7
+      ],
+      "span": 5,
+      "open": false,
+      "unblocked": true,
+      "legal": false,
+      "blockers": [
+        "第7格无孔"
+      ]
+    },
+    {
+      "edge": [
+        3,
+        8
+      ],
+      "span": 5,
+      "open": true,
+      "unblocked": true,
+      "legal": true,
+      "blockers": []
+    }
+  ],
+  "audit": [
+    {
+      "seq": 1,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "measurement-read",
+      "blockHole": 6,
+      "fixedSpan": 5,
+      "source": "jobs/downstream/local-measurements.json"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "holes-recomputed",
+      "master": "11110101",
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "independent-evaluation",
+      "verdict": "reject",
+      "reasonCode": "INSUFFICIENT_CLAMPS",
+      "capacity": 1
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-05T17:30:09.207Z",
+      "kind": "rejection-returned",
+      "reasonCode": "INSUFFICIENT_CLAMPS",
+      "capacity": 1,
+      "noPinDrop": true,
+      "noPress": true
+    }
+  ],
+  "verdict": "rejected",
+  "returnReason": "该固定销距下能同时到位的夹数不足（固定跨 5 刻：合法可并装 1 副，要求 2 副）",
+  "failedMachineAttempt": {
+    "submitted": [
+      {
+        "id": "DS-K1",
+        "span": 5,
+        "pins": [
+          3,
+          8
+        ]
+      },
+      {
+        "id": "DS-K2",
+        "span": 5,
+        "pins": [
+          1,
+          6
+        ]
+      }
+    ],
+    "validation": {
+      "ok": false,
+      "errors": [
+        {
+          "code": "HOLE_BLOCKED",
+          "clampId": "DS-K2",
+          "hole": 6,
+          "message": "销位被台面挡块挡住：第 6 孔"
+        }
+      ],
+      "normalized": [
+        {
+          "id": "DS-K1",
+          "span": 5,
+          "pins": [
+            3,
+            8
+          ],
+          "a": 3,
+          "b": 8
+        },
+        {
+          "id": "DS-K2",
+          "span": 5,
+          "pins": [
+            1,
+            6
+          ],
+          "a": 1,
+          "b": 6
+        }
+      ],
+      "usage": [
+        {
+          "hole": 3,
+          "clampIds": [
+            "DS-K1"
+          ]
+        },
+        {
+          "hole": 8,
+          "clampIds": [
+            "DS-K1"
+          ]
+        },
+        {
+          "hole": 1,
+          "clampIds": [
+            "DS-K2"
+          ]
+        },
+        {
+          "hole": 6,
+          "clampIds": [
+            "DS-K2"
+          ]
+        }
+      ]
+    }
+  }
+}

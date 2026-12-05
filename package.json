@@ -1,0 +1,19 @@
+{
+  "name": "bit-slip-press-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bit Slip original punched-tape bench plus the Bit Slip A press-table positioning-tape work orders, clamp matching, Custom punch readbacks and downstream fixed-spacing trials.",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python3 -m http.server 8000",
+    "jobs": "node scripts/run-press-jobs.mjs",
+    "jobs:reset": "node scripts/run-press-jobs.mjs --reset",
+    "downstream": "node scripts/run-downstream.mjs",
+    "downstream:reset": "node scripts/run-downstream.mjs --reset",
+    "all-jobs": "node scripts/run-press-jobs.mjs && node scripts/run-downstream.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

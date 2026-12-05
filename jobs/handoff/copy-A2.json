@@ -1,0 +1,30 @@
+{
+  "schema": "bit-slip-working-copy@1",
+  "copyId": "WO-A-02-WORK-COPY",
+  "workOrderId": "WO-A-02",
+  "parentTape": {
+    "tapeId": "A",
+    "master": "10010101",
+    "gate": 3,
+    "originalShift": "00-original-A/shift-A.json"
+  },
+  "punches": [
+    2,
+    3
+  ],
+  "master": "11110101",
+  "holes": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "blockedHole": 6,
+  "maxNewPunches": 2,
+  "irreversible": true,
+  "createdAt": "2026-12-05T17:30:09.110Z",
+  "signedAt": "2026-12-05T17:30:09.110Z",
+  "workOrder": "03-wo-a02-two-clamps/workorder.json"
+}

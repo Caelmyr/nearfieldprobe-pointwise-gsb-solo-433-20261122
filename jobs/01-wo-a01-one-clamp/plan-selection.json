@@ -1,0 +1,3524 @@
+{
+  "schema": "bit-slip-press@1",
+  "decidedBy": "press-workbench-selector",
+  "criteria": {
+    "block": 6,
+    "minConcurrent": 1,
+    "maxPunches": 2,
+    "spans": [
+      2,
+      5
+    ],
+    "policy": "fewest-punches -> best-worst-block -> lex"
+  },
+  "table": [
+    {
+      "punches": [],
+      "punchCount": 0,
+      "master": "10010101",
+      "holes": [
+        1,
+        4,
+        6,
+        8
+      ],
+      "atBlockCapacity": 0,
+      "atBlockPlacement": [],
+      "atBlockEligible": [],
+      "worstCapacity": 0,
+      "worstBlocks": [
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 0,
+          "placement": [],
+          "eligibleEdges": []
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": false
+    },
+    {
+      "punches": [
+        2
+      ],
+      "punchCount": 1,
+      "master": "11010101",
+      "holes": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "atBlockCapacity": 1,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-2-4",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ],
+          "a": 2,
+          "b": 4
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 2,
+          "b": 4,
+          "span": 2
+        }
+      ],
+      "worstCapacity": 1,
+      "worstBlocks": [
+        2,
+        4,
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 2,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    },
+    {
+      "punches": [
+        3
+      ],
+      "punchCount": 1,
+      "master": "10110101",
+      "holes": [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "atBlockCapacity": 1,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-1-3",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ],
+          "a": 1,
+          "b": 3
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 1,
+          "b": 3,
+          "span": 2
+        },
+        {
+          "a": 3,
+          "b": 8,
+          "span": 5
+        }
+      ],
+      "worstCapacity": 1,
+      "worstBlocks": [
+        3,
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-3-8",
+              "span": 5,
+              "pins": [
+                3,
+                8
+              ],
+              "a": 3,
+              "b": 8
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 3,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    },
+    {
+      "punches": [
+        5
+      ],
+      "punchCount": 1,
+      "master": "10011101",
+      "holes": [
+        1,
+        4,
+        5,
+        6,
+        8
+      ],
+      "atBlockCapacity": 0,
+      "atBlockPlacement": [],
+      "atBlockEligible": [],
+      "worstCapacity": 0,
+      "worstBlocks": [
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 5,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 0,
+          "placement": [],
+          "eligibleEdges": []
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": false
+    },
+    {
+      "punches": [
+        7
+      ],
+      "punchCount": 1,
+      "master": "10010111",
+      "holes": [
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "atBlockCapacity": 0,
+      "atBlockPlacement": [],
+      "atBlockEligible": [],
+      "worstCapacity": 0,
+      "worstBlocks": [
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 0,
+          "placement": [],
+          "eligibleEdges": []
+        },
+        {
+          "block": 7,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": false
+    },
+    {
+      "punches": [
+        2,
+        3
+      ],
+      "punchCount": 2,
+      "master": "11110101",
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "atBlockCapacity": 2,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-1-3",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ],
+          "a": 1,
+          "b": 3
+        },
+        {
+          "id": "AUTO-2-4",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ],
+          "a": 2,
+          "b": 4
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 1,
+          "b": 3,
+          "span": 2
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "span": 2
+        },
+        {
+          "a": 3,
+          "b": 8,
+          "span": 5
+        }
+      ],
+      "worstCapacity": 2,
+      "worstBlocks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            },
+            {
+              "id": "AUTO-3-8",
+              "span": 5,
+              "pins": [
+                3,
+                8
+              ],
+              "a": 3,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 2,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 3,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    },
+    {
+      "punches": [
+        2,
+        5
+      ],
+      "punchCount": 2,
+      "master": "11011101",
+      "holes": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "atBlockCapacity": 1,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-2-4",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ],
+          "a": 2,
+          "b": 4
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 2,
+          "b": 4,
+          "span": 2
+        }
+      ],
+      "worstCapacity": 1,
+      "worstBlocks": [
+        2,
+        4,
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 2,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 5,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    },
+    {
+      "punches": [
+        2,
+        7
+      ],
+      "punchCount": 2,
+      "master": "11010111",
+      "holes": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "atBlockCapacity": 1,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-2-4",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ],
+          "a": 2,
+          "b": 4
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 2,
+          "b": 4,
+          "span": 2
+        },
+        {
+          "a": 2,
+          "b": 7,
+          "span": 5
+        }
+      ],
+      "worstCapacity": 1,
+      "worstBlocks": [
+        2,
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 2,
+              "b": 7,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 2,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-2-7",
+              "span": 5,
+              "pins": [
+                2,
+                7
+              ],
+              "a": 2,
+              "b": 7
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 7,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 2,
+              "b": 7,
+              "span": 5
+            }
+          ]
+        },
+        {
+          "block": 7,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 2,
+              "b": 7,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    },
+    {
+      "punches": [
+        3,
+        5
+      ],
+      "punchCount": 2,
+      "master": "10111101",
+      "holes": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "atBlockCapacity": 1,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-1-3",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ],
+          "a": 1,
+          "b": 3
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 1,
+          "b": 3,
+          "span": 2
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "span": 2
+        },
+        {
+          "a": 3,
+          "b": 8,
+          "span": 5
+        }
+      ],
+      "worstCapacity": 1,
+      "worstBlocks": [
+        3,
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-3-5",
+              "span": 2,
+              "pins": [
+                3,
+                5
+              ],
+              "a": 3,
+              "b": 5
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 3,
+              "b": 5,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 3,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 5,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 5,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 5,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 5,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    },
+    {
+      "punches": [
+        3,
+        7
+      ],
+      "punchCount": 2,
+      "master": "10110111",
+      "holes": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "atBlockCapacity": 1,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-1-3",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ],
+          "a": 1,
+          "b": 3
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 1,
+          "b": 3,
+          "span": 2
+        },
+        {
+          "a": 3,
+          "b": 8,
+          "span": 5
+        }
+      ],
+      "worstCapacity": 1,
+      "worstBlocks": [
+        3,
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-3-8",
+              "span": 5,
+              "pins": [
+                3,
+                8
+              ],
+              "a": 3,
+              "b": 8
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 3,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            }
+          ]
+        },
+        {
+          "block": 7,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    },
+    {
+      "punches": [
+        5,
+        7
+      ],
+      "punchCount": 2,
+      "master": "10011111",
+      "holes": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "atBlockCapacity": 1,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-5-7",
+          "span": 2,
+          "pins": [
+            5,
+            7
+          ],
+          "a": 5,
+          "b": 7
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 5,
+          "b": 7,
+          "span": 2
+        }
+      ],
+      "worstCapacity": 1,
+      "worstBlocks": [
+        5,
+        6,
+        7
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            },
+            {
+              "id": "AUTO-5-7",
+              "span": 2,
+              "pins": [
+                5,
+                7
+              ],
+              "a": 5,
+              "b": 7
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 5,
+              "b": 7,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-5-7",
+              "span": 2,
+              "pins": [
+                5,
+                7
+              ],
+              "a": 5,
+              "b": 7
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 5,
+              "b": 7,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 5,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-5-7",
+              "span": 2,
+              "pins": [
+                5,
+                7
+              ],
+              "a": 5,
+              "b": 7
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 5,
+              "b": 7,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 7,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-5-7",
+              "span": 2,
+              "pins": [
+                5,
+                7
+              ],
+              "a": 5,
+              "b": 7
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 5,
+              "b": 7,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    }
+  ],
+  "compliantIds": [
+    "2",
+    "3",
+    "2+3",
+    "2+5",
+    "2+7",
+    "3+5",
+    "3+7",
+    "5+7"
+  ],
+  "frontier": [
+    {
+      "punches": [
+        2
+      ],
+      "punchCount": 1,
+      "worstCapacity": 1,
+      "atBlockCapacity": 1
+    },
+    {
+      "punches": [
+        3
+      ],
+      "punchCount": 1,
+      "worstCapacity": 1,
+      "atBlockCapacity": 1
+    },
+    {
+      "punches": [
+        2,
+        3
+      ],
+      "punchCount": 2,
+      "worstCapacity": 2,
+      "atBlockCapacity": 2
+    }
+  ],
+  "selected": {
+    "punches": [
+      2
+    ],
+    "punchCount": 1,
+    "master": "11010101",
+    "holes": [
+      1,
+      2,
+      4,
+      6,
+      8
+    ],
+    "atBlockCapacity": 1,
+    "atBlockPlacement": [
+      {
+        "id": "AUTO-2-4",
+        "span": 2,
+        "pins": [
+          2,
+          4
+        ],
+        "a": 2,
+        "b": 4
+      }
+    ],
+    "atBlockEligible": [
+      {
+        "a": 2,
+        "b": 4,
+        "span": 2
+      }
+    ],
+    "worstCapacity": 1,
+    "worstBlocks": [
+      2,
+      4,
+      6
+    ],
+    "worstEntries": [
+      {
+        "block": 1,
+        "maxConcurrent": 2,
+        "placement": [
+          {
+            "id": "AUTO-2-4",
+            "span": 2,
+            "pins": [
+              2,
+              4
+            ],
+            "a": 2,
+            "b": 4
+          },
+          {
+            "id": "AUTO-6-8",
+            "span": 2,
+            "pins": [
+              6,
+              8
+            ],
+            "a": 6,
+            "b": 8
+          }
+        ],
+        "eligibleEdges": [
+          {
+            "a": 2,
+            "b": 4,
+            "span": 2
+          },
+          {
+            "a": 4,
+            "b": 6,
+            "span": 2
+          },
+          {
+            "a": 6,
+            "b": 8,
+            "span": 2
+          }
+        ]
+      },
+      {
+        "block": 2,
+        "maxConcurrent": 1,
+        "placement": [
+          {
+            "id": "AUTO-1-6",
+            "span": 5,
+            "pins": [
+              1,
+              6
+            ],
+            "a": 1,
+            "b": 6
+          }
+        ],
+        "eligibleEdges": [
+          {
+            "a": 1,
+            "b": 6,
+            "span": 5
+          },
+          {
+            "a": 4,
+            "b": 6,
+            "span": 2
+          },
+          {
+            "a": 6,
+            "b": 8,
+            "span": 2
+          }
+        ]
+      },
+      {
+        "block": 4,
+        "maxConcurrent": 1,
+        "placement": [
+          {
+            "id": "AUTO-1-6",
+            "span": 5,
+            "pins": [
+              1,
+              6
+            ],
+            "a": 1,
+            "b": 6
+          }
+        ],
+        "eligibleEdges": [
+          {
+            "a": 1,
+            "b": 6,
+            "span": 5
+          },
+          {
+            "a": 6,
+            "b": 8,
+            "span": 2
+          }
+        ]
+      },
+      {
+        "block": 6,
+        "maxConcurrent": 1,
+        "placement": [
+          {
+            "id": "AUTO-2-4",
+            "span": 2,
+            "pins": [
+              2,
+              4
+            ],
+            "a": 2,
+            "b": 4
+          }
+        ],
+        "eligibleEdges": [
+          {
+            "a": 2,
+            "b": 4,
+            "span": 2
+          }
+        ]
+      },
+      {
+        "block": 8,
+        "maxConcurrent": 2,
+        "placement": [
+          {
+            "id": "AUTO-1-6",
+            "span": 5,
+            "pins": [
+              1,
+              6
+            ],
+            "a": 1,
+            "b": 6
+          },
+          {
+            "id": "AUTO-2-4",
+            "span": 2,
+            "pins": [
+              2,
+              4
+            ],
+            "a": 2,
+            "b": 4
+          }
+        ],
+        "eligibleEdges": [
+          {
+            "a": 1,
+            "b": 6,
+            "span": 5
+          },
+          {
+            "a": 2,
+            "b": 4,
+            "span": 2
+          },
+          {
+            "a": 4,
+            "b": 6,
+            "span": 2
+          }
+        ]
+      }
+    ],
+    "compliant": true
+  },
+  "runnersUp": [
+    {
+      "punches": [
+        3
+      ],
+      "punchCount": 1,
+      "master": "10110101",
+      "holes": [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "atBlockCapacity": 1,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-1-3",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ],
+          "a": 1,
+          "b": 3
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 1,
+          "b": 3,
+          "span": 2
+        },
+        {
+          "a": 3,
+          "b": 8,
+          "span": 5
+        }
+      ],
+      "worstCapacity": 1,
+      "worstBlocks": [
+        3,
+        6
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-3-8",
+              "span": 5,
+              "pins": [
+                3,
+                8
+              ],
+              "a": 3,
+              "b": 8
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 3,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 1,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    },
+    {
+      "punches": [
+        2,
+        3
+      ],
+      "punchCount": 2,
+      "master": "11110101",
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "atBlockCapacity": 2,
+      "atBlockPlacement": [
+        {
+          "id": "AUTO-1-3",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ],
+          "a": 1,
+          "b": 3
+        },
+        {
+          "id": "AUTO-2-4",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ],
+          "a": 2,
+          "b": 4
+        }
+      ],
+      "atBlockEligible": [
+        {
+          "a": 1,
+          "b": 3,
+          "span": 2
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "span": 2
+        },
+        {
+          "a": 3,
+          "b": 8,
+          "span": 5
+        }
+      ],
+      "worstCapacity": 2,
+      "worstBlocks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "worstEntries": [
+        {
+          "block": 1,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            },
+            {
+              "id": "AUTO-3-8",
+              "span": 5,
+              "pins": [
+                3,
+                8
+              ],
+              "a": 3,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 2,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-4-6",
+              "span": 2,
+              "pins": [
+                4,
+                6
+              ],
+              "a": 4,
+              "b": 6
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 3,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-6",
+              "span": 5,
+              "pins": [
+                1,
+                6
+              ],
+              "a": 1,
+              "b": 6
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 4,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-6-8",
+              "span": 2,
+              "pins": [
+                6,
+                8
+              ],
+              "a": 6,
+              "b": 8
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            },
+            {
+              "a": 6,
+              "b": 8,
+              "span": 2
+            }
+          ]
+        },
+        {
+          "block": 6,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "span": 5
+            }
+          ]
+        },
+        {
+          "block": 8,
+          "maxConcurrent": 2,
+          "placement": [
+            {
+              "id": "AUTO-1-3",
+              "span": 2,
+              "pins": [
+                1,
+                3
+              ],
+              "a": 1,
+              "b": 3
+            },
+            {
+              "id": "AUTO-2-4",
+              "span": 2,
+              "pins": [
+                2,
+                4
+              ],
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "eligibleEdges": [
+            {
+              "a": 1,
+              "b": 3,
+              "span": 2
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "span": 5
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "span": 2
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "span": 2
+            }
+          ]
+        }
+      ],
+      "compliant": true
+    }
+  ]
+}

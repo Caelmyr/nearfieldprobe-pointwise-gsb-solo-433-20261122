@@ -1,0 +1,31 @@
+{
+  "schema": "bit-slip-local-measurements@1",
+  "recordedAt": "2026-12-05T17:30:09.207Z",
+  "station": "后道压合机 DS-PRESS",
+  "block": {
+    "hole": 6,
+    "status": "measured",
+    "source": "现场挡块目视+定位销孔位复核",
+    "measuredAt": "2026-12-05T17:30:09.207Z"
+  },
+  "spacings": {
+    "span2": {
+      "span": 2,
+      "status": "measured",
+      "source": "固定销距档尺读数 2 刻",
+      "measuredAt": "2026-12-05T17:30:09.207Z"
+    },
+    "span5": {
+      "span": 5,
+      "status": "measured",
+      "source": "固定销距档尺读数 5 刻",
+      "measuredAt": "2026-12-05T17:30:09.207Z"
+    },
+    "span-reconfig-missing": {
+      "span": null,
+      "status": "missing",
+      "source": "换型后销距档尺未回读",
+      "measuredAt": null
+    }
+  }
+}

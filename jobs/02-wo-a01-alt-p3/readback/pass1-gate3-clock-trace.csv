@@ -1,0 +1,9 @@
+clock,original_sample,receiver_buffer,clock_copy
+1,1,1,1
+2,0,10,0
+3,miss,10,miss
+4,1,101,1
+5,0,1010,0
+6,1,10101,1
+7,0,101010,0
+8,1,1010101,1

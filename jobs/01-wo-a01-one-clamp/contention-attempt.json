@@ -1,0 +1,87 @@
+{
+  "at": "2026-12-05T17:30:09.110Z",
+  "label": "超装尝试：两副跨2刻夹抢第4孔，且 K2 踩挡块第6孔",
+  "submitted": [
+    {
+      "id": "K1",
+      "span": 2,
+      "pins": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "K2",
+      "span": 2,
+      "pins": [
+        4,
+        6
+      ]
+    }
+  ],
+  "copyMasterAtAttempt": "11010101",
+  "validation": {
+    "ok": false,
+    "errors": [
+      {
+        "code": "HOLE_BLOCKED",
+        "clampId": "K2",
+        "hole": 6,
+        "message": "销位被台面挡块挡住：第 6 孔"
+      },
+      {
+        "code": "SHARED_HOLE",
+        "hole": 4,
+        "clampIds": [
+          "K1",
+          "K2"
+        ],
+        "message": "两副夹共用同一个孔，装不成：第 4 孔被 K1、K2 共用"
+      }
+    ],
+    "normalized": [
+      {
+        "id": "K1",
+        "span": 2,
+        "pins": [
+          2,
+          4
+        ],
+        "a": 2,
+        "b": 4
+      },
+      {
+        "id": "K2",
+        "span": 2,
+        "pins": [
+          4,
+          6
+        ],
+        "a": 4,
+        "b": 6
+      }
+    ],
+    "usage": [
+      {
+        "hole": 2,
+        "clampIds": [
+          "K1"
+        ]
+      },
+      {
+        "hole": 4,
+        "clampIds": [
+          "K1",
+          "K2"
+        ]
+      },
+      {
+        "hole": 6,
+        "clampIds": [
+          "K2"
+        ]
+      }
+    ]
+  },
+  "visibleReason": "销位被台面挡块挡住：第 6 孔；两副夹共用同一个孔，装不成：第 4 孔被 K1、K2 共用"
+}

@@ -1,0 +1,31 @@
+{
+  "chosenAlternative": {
+    "punches": [
+      3
+    ],
+    "master": "10110101",
+    "atBlockCapacity": 1,
+    "worstCapacity": 1
+  },
+  "reason": "与采用件同为 1 孔、最坏挡孔保证同为 1 的 Pareto 合规补法；[3] 在第6挡孔下同时给出跨2刻 (1,3) 与跨5刻 (3,8) 两种夹位，但二者共用新冲的第3孔，不能并装——用于复验另一做法并让抢孔可见",
+  "comparison": {
+    "adopted_P2": {
+      "punches": 1,
+      "master": "11010101",
+      "realClampAtBlock6": "span2 (2,4)",
+      "alternativeEdges": [
+        "(2,4) d2"
+      ]
+    },
+    "alternative_P3": {
+      "punches": 1,
+      "master": "10110101",
+      "candidateEdgesAtBlock6": [
+        "(1,3) d2",
+        "(3,8) d5"
+      ],
+      "sharedHole": 3,
+      "worstCapacity": 1
+    }
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "schema": "bit-slip-press@1",
+  "id": "WO-A-ALT-01",
+  "title": "同一原带另开作业：复验补冲第3格的合规做法（含抢孔可见演示）",
+  "kind": "alternative",
+  "shift": "gsb_solo_433_2",
+  "operator": "压合台工作台",
+  "createdAt": "2026-12-05T17:30:09.110Z",
+  "stage": "signed",
+  "source": {
+    "tapeId": "A",
+    "code": "BSLIP/A/10010101/G3",
+    "master": "10010101",
+    "gate": 3,
+    "originNote": "真 A 带：原台沿原钟实扫，原带留存只读",
+    "originalShiftFile": "jobs/00-original-A/shift-A.json"
+  },
+  "copy": {
+    "copyId": "WO-A-ALT-01-WORK-COPY",
+    "parentTapeId": "A",
+    "master": "10110101",
+    "punches": [
+      3
+    ],
+    "status": "punched-working-copy"
+  },
+  "requirement": {
+    "minConcurrent": 1,
+    "block": 6,
+    "maxPunches": 2,
+    "mixedSpans": true
+  },
+  "observation": {
+    "block": 6,
+    "at": "2026-12-05T17:30:09.110Z",
+    "source": "同一现场挡块仍在第 6 孔（另开作业前重新目视）",
+    "note": null
+  },
+  "selection": {
+    "punches": [
+      3
+    ],
+    "master": "10110101",
+    "punchCount": 1,
+    "atBlockCapacity": 1,
+    "worstCapacity": 1,
+    "worstBlocks": [
+      3,
+      6
+    ],
+    "decidedBy": "press-workbench-selector",
+    "policy": "fewest-punches -> best-worst-block -> lex",
+    "note": "工作台 Pareto 前沿的另一最小冲孔合规件（政策平局另一支）"
+  },
+  "punchLog": [
+    {
+      "cell": 3,
+      "at": "2026-12-05T17:30:09.110Z",
+      "beforeBit": "0",
+      "afterBit": "1",
+      "masterBefore": "10010101",
+      "masterAfter": "10110101",
+      "openHoles": [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "closedCells": [
+        2,
+        5,
+        7
+      ],
+      "inSelectedPlan": true,
+      "method": "冲孔后按八位图样独立重算孔位"
+    }
+  ],
+  "attempts": [
+    {
+      "seq": 1,
+      "at": "2026-12-05T17:30:09.110Z",
+      "label": "两副夹抢第3孔：C2 跨2刻 (1,3) 与 C5 跨5刻 (3,8) 同用新孔3",
+      "submitted": [
+        {
+          "id": "C2",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "C5",
+          "span": 5,
+          "pins": [
+            3,
+            8
+          ]
+        }
+      ],
+      "block": 6,
+      "verdict": "rejected",
+      "errors": [
+        {
+          "code": "SHARED_HOLE",
+          "hole": 3,
+          "clampIds": [
+            "C2",
+            "C5"
+          ],
+          "message": "两副夹共用同一个孔，装不成：第 3 孔被 C2、C5 共用"
+        }
+      ],
+      "normalized": [
+        {
+          "id": "C2",
+          "span": 2,
+          "pins": [
+            1,
+            3
+          ],
+          "a": 1,
+          "b": 3
+        },
+        {
+          "id": "C5",
+          "span": 5,
+          "pins": [
+            3,
+            8
+          ],
+          "a": 3,
+          "b": 8
+        }
+      ],
+      "holeUsage": [
+        {
+          "hole": 1,
+          "clampIds": [
+            "C2"
+          ]
+        },
+        {
+          "hole": 3,
+          "clampIds": [
+            "C2",
+            "C5"
+          ]
+        },
+        {
+          "hole": 8,
+          "clampIds": [
+            "C5"
+          ]
+        }
+      ],
+      "requiredConcurrent": 1
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-05T17:30:09.110Z",
+      "label": "复验实装：只下跨5刻夹 C5，销位第3(新冲)-第8(原孔)",
+      "submitted": [
+        {
+          "id": "C5",
+          "span": 5,
+          "pins": [
+            3,
+            8
+          ]
+        }
+      ],
+      "block": 6,
+      "verdict": "accepted",
+      "errors": [],
+      "normalized": [
+        {
+          "id": "C5",
+          "span": 5,
+          "pins": [
+            3,
+            8
+          ],
+          "a": 3,
+          "b": 8
+        }
+      ],
+      "holeUsage": [
+        {
+          "hole": 3,
+          "clampIds": [
+            "C5"
+          ]
+        },
+        {
+          "hole": 8,
+          "clampIds": [
+            "C5"
+          ]
+        }
+      ],
+      "requiredConcurrent": 1
+    }
+  ],
+  "install": {
+    "at": "2026-12-05T17:30:09.110Z",
+    "block": 6,
+    "clamps": [
+      {
+        "id": "C5",
+        "span": 5,
+        "pins": [
+          3,
+          8
+        ]
+      }
+    ],
+    "pinDrops": [
+      {
+        "clampId": "C5",
+        "holes": [
+          3,
+          8
+        ],
+        "dropped": true
+      }
+    ],
+    "note": "抢孔对被拒后，单装跨5刻 (3,8)"
+  },
+  "press": {
+    "at": "2026-12-05T17:30:09.110Z",
+    "cycle": {
+      "machine": "bit-slip-press-table",
+      "pressureMpa": 0.8,
+      "dwellMs": 1200,
+      "strokes": 1
+    },
+    "result": "pressed",
+    "clamps": [
+      "C5"
+    ]
+  },
+  "signoff": {
+    "at": "2026-12-05T17:30:09.110Z",
+    "signer": "压合台值班员（workbench-433）",
+    "verdict": "qualified",
+    "note": "另一合规做法复验件：仅新冲第3格，实装一副跨5刻夹并压合"
+  },
+  "resume": null,
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-05T17:30:09.142Z",
+      "kind": "block-observed",
+      "observation": {
+        "block": 6,
+        "at": "2026-12-05T17:30:09.110Z",
+        "source": "同一现场挡块仍在第 6 孔（另开作业前重新目视）",
+        "note": null
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "plan-selected",
+      "punches": [
+        3
+      ],
+      "master": "10110101",
+      "atBlockCapacity": 1,
+      "worstCapacity": 1
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-05T17:30:09.142Z",
+      "kind": "hole-punched",
+      "inspection": {
+        "cell": 3,
+        "at": "2026-12-05T17:30:09.110Z",
+        "beforeBit": "0",
+        "afterBit": "1",
+        "masterBefore": "10010101",
+        "masterAfter": "10110101",
+        "openHoles": [
+          1,
+          3,
+          4,
+          6,
+          8
+        ],
+        "closedCells": [
+          2,
+          5,
+          7
+        ],
+        "inSelectedPlan": true,
+        "method": "冲孔后按八位图样独立重算孔位"
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "hole-inspected",
+      "cell": 3,
+      "openHoles": [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "closedCells": [
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "clamp-attempt",
+      "attemptSeq": 1,
+      "verdict": "rejected",
+      "codes": [
+        "SHARED_HOLE"
+      ],
+      "label": "两副夹抢第3孔：C2 跨2刻 (1,3) 与 C5 跨5刻 (3,8) 同用新孔3"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "clamp-attempt",
+      "attemptSeq": 2,
+      "verdict": "accepted",
+      "codes": [],
+      "label": "复验实装：只下跨5刻夹 C5，销位第3(新冲)-第8(原孔)"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "pins-dropped",
+      "install": {
+        "at": "2026-12-05T17:30:09.110Z",
+        "block": 6,
+        "clamps": [
+          {
+            "id": "C5",
+            "span": 5,
+            "pins": [
+              3,
+              8
+            ]
+          }
+        ],
+        "pinDrops": [
+          {
+            "clampId": "C5",
+            "holes": [
+              3,
+              8
+            ],
+            "dropped": true
+          }
+        ],
+        "note": "抢孔对被拒后，单装跨5刻 (3,8)"
+      }
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "press-cycle",
+      "press": {
+        "at": "2026-12-05T17:30:09.110Z",
+        "cycle": {
+          "machine": "bit-slip-press-table",
+          "pressureMpa": 0.8,
+          "dwellMs": 1200,
+          "strokes": 1
+        },
+        "result": "pressed",
+        "clamps": [
+          "C5"
+        ]
+      }
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "workorder-signed",
+      "signoff": {
+        "at": "2026-12-05T17:30:09.110Z",
+        "signer": "压合台值班员（workbench-433）",
+        "verdict": "qualified",
+        "note": "另一合规做法复验件：仅新冲第3格，实装一副跨5刻夹并压合"
+      }
+    }
+  ],
+  "seq": 9
+}

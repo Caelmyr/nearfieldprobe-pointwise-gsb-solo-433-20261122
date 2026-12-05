@@ -1,0 +1,3 @@
+seq,cell,before_bit,after_bit,open_holes_after,in_selected_plan,at
+1,2,0,1,"1 2 4 6 8",true,2026-12-05T17:30:09.110Z
+2,3,0,1,"1 2 3 4 6 8",true,2026-12-05T17:30:09.110Z

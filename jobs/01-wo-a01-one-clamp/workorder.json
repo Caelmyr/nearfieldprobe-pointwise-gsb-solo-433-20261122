@@ -1,0 +1,408 @@
+{
+  "schema": "bit-slip-press@1",
+  "id": "WO-A-01",
+  "title": "Bit Slip A 压合台定位带工单一：挡第6孔时至少同时装一副夹（少冲孔优先）",
+  "kind": "workbench",
+  "shift": "gsb_solo_433_2",
+  "operator": "压合台工作台",
+  "createdAt": "2026-12-05T17:30:09.110Z",
+  "stage": "signed",
+  "source": {
+    "tapeId": "A",
+    "code": "BSLIP/A/10010101/G3",
+    "master": "10010101",
+    "gate": 3,
+    "originNote": "真 A 带：原台沿原钟实扫，原带留存只读",
+    "originalShiftFile": "jobs/00-original-A/shift-A.json"
+  },
+  "copy": {
+    "copyId": "WO-A-01-WORK-COPY",
+    "parentTapeId": "A",
+    "master": "11010101",
+    "punches": [
+      2
+    ],
+    "status": "punched-working-copy"
+  },
+  "requirement": {
+    "minConcurrent": 1,
+    "block": 6,
+    "maxPunches": 2,
+    "mixedSpans": true
+  },
+  "observation": {
+    "block": 6,
+    "at": "2026-12-05T17:30:09.110Z",
+    "source": "压合台现场挡块实测：挡块落在第 6 孔",
+    "note": null
+  },
+  "selection": {
+    "punches": [
+      2
+    ],
+    "master": "11010101",
+    "punchCount": 1,
+    "atBlockCapacity": 1,
+    "worstCapacity": 1,
+    "worstBlocks": [
+      2,
+      4,
+      6
+    ],
+    "decidedBy": "press-workbench-selector",
+    "policy": null,
+    "note": null
+  },
+  "punchLog": [
+    {
+      "cell": 2,
+      "at": "2026-12-05T17:30:09.110Z",
+      "beforeBit": "0",
+      "afterBit": "1",
+      "masterBefore": "10010101",
+      "masterAfter": "11010101",
+      "openHoles": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "closedCells": [
+        3,
+        5,
+        7
+      ],
+      "inSelectedPlan": true,
+      "method": "冲孔后按八位图样独立重算孔位"
+    }
+  ],
+  "attempts": [
+    {
+      "seq": 1,
+      "at": "2026-12-05T17:30:09.110Z",
+      "label": "超装尝试：两副跨2刻夹抢第4孔，且 K2 踩挡块第6孔",
+      "submitted": [
+        {
+          "id": "K1",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "K2",
+          "span": 2,
+          "pins": [
+            4,
+            6
+          ]
+        }
+      ],
+      "block": 6,
+      "verdict": "rejected",
+      "errors": [
+        {
+          "code": "HOLE_BLOCKED",
+          "clampId": "K2",
+          "hole": 6,
+          "message": "销位被台面挡块挡住：第 6 孔"
+        },
+        {
+          "code": "SHARED_HOLE",
+          "hole": 4,
+          "clampIds": [
+            "K1",
+            "K2"
+          ],
+          "message": "两副夹共用同一个孔，装不成：第 4 孔被 K1、K2 共用"
+        }
+      ],
+      "normalized": [
+        {
+          "id": "K1",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ],
+          "a": 2,
+          "b": 4
+        },
+        {
+          "id": "K2",
+          "span": 2,
+          "pins": [
+            4,
+            6
+          ],
+          "a": 4,
+          "b": 6
+        }
+      ],
+      "holeUsage": [
+        {
+          "hole": 2,
+          "clampIds": [
+            "K1"
+          ]
+        },
+        {
+          "hole": 4,
+          "clampIds": [
+            "K1",
+            "K2"
+          ]
+        },
+        {
+          "hole": 6,
+          "clampIds": [
+            "K2"
+          ]
+        }
+      ],
+      "requiredConcurrent": 1
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-05T17:30:09.110Z",
+      "label": "合规实装：K1 跨2刻，销位第2(新冲)-第4(原孔)，避开第6挡孔",
+      "submitted": [
+        {
+          "id": "K1",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ]
+        }
+      ],
+      "block": 6,
+      "verdict": "accepted",
+      "errors": [],
+      "normalized": [
+        {
+          "id": "K1",
+          "span": 2,
+          "pins": [
+            2,
+            4
+          ],
+          "a": 2,
+          "b": 4
+        }
+      ],
+      "holeUsage": [
+        {
+          "hole": 2,
+          "clampIds": [
+            "K1"
+          ]
+        },
+        {
+          "hole": 4,
+          "clampIds": [
+            "K1"
+          ]
+        }
+      ],
+      "requiredConcurrent": 1
+    }
+  ],
+  "install": {
+    "at": "2026-12-05T17:30:09.110Z",
+    "block": 6,
+    "clamps": [
+      {
+        "id": "K1",
+        "span": 2,
+        "pins": [
+          2,
+          4
+        ]
+      }
+    ],
+    "pinDrops": [
+      {
+        "clampId": "K1",
+        "holes": [
+          2,
+          4
+        ],
+        "dropped": true
+      }
+    ],
+    "note": "挡块在第6孔；唯一合法夹位 (2,4) 落销"
+  },
+  "press": {
+    "at": "2026-12-05T17:30:09.110Z",
+    "cycle": {
+      "machine": "bit-slip-press-table",
+      "pressureMpa": 0.8,
+      "dwellMs": 1200,
+      "strokes": 1
+    },
+    "result": "pressed",
+    "clamps": [
+      "K1"
+    ]
+  },
+  "signoff": {
+    "at": "2026-12-05T17:30:09.110Z",
+    "signer": "压合台值班员（workbench-433）",
+    "verdict": "qualified",
+    "note": "工单一采用件：仅新冲第2格，实装一副跨2刻夹并压合"
+  },
+  "resume": null,
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-05T17:30:09.136Z",
+      "kind": "block-observed",
+      "observation": {
+        "block": 6,
+        "at": "2026-12-05T17:30:09.110Z",
+        "source": "压合台现场挡块实测：挡块落在第 6 孔",
+        "note": null
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "plan-selected",
+      "punches": [
+        2
+      ],
+      "master": "11010101",
+      "atBlockCapacity": 1,
+      "worstCapacity": 1
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-05T17:30:09.136Z",
+      "kind": "hole-punched",
+      "inspection": {
+        "cell": 2,
+        "at": "2026-12-05T17:30:09.110Z",
+        "beforeBit": "0",
+        "afterBit": "1",
+        "masterBefore": "10010101",
+        "masterAfter": "11010101",
+        "openHoles": [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        "closedCells": [
+          3,
+          5,
+          7
+        ],
+        "inSelectedPlan": true,
+        "method": "冲孔后按八位图样独立重算孔位"
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "hole-inspected",
+      "cell": 2,
+      "openHoles": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "closedCells": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "clamp-attempt",
+      "attemptSeq": 1,
+      "verdict": "rejected",
+      "codes": [
+        "HOLE_BLOCKED",
+        "SHARED_HOLE"
+      ],
+      "label": "超装尝试：两副跨2刻夹抢第4孔，且 K2 踩挡块第6孔"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "clamp-attempt",
+      "attemptSeq": 2,
+      "verdict": "accepted",
+      "codes": [],
+      "label": "合规实装：K1 跨2刻，销位第2(新冲)-第4(原孔)，避开第6挡孔"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "pins-dropped",
+      "install": {
+        "at": "2026-12-05T17:30:09.110Z",
+        "block": 6,
+        "clamps": [
+          {
+            "id": "K1",
+            "span": 2,
+            "pins": [
+              2,
+              4
+            ]
+          }
+        ],
+        "pinDrops": [
+          {
+            "clampId": "K1",
+            "holes": [
+              2,
+              4
+            ],
+            "dropped": true
+          }
+        ],
+        "note": "挡块在第6孔；唯一合法夹位 (2,4) 落销"
+      }
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "press-cycle",
+      "press": {
+        "at": "2026-12-05T17:30:09.110Z",
+        "cycle": {
+          "machine": "bit-slip-press-table",
+          "pressureMpa": 0.8,
+          "dwellMs": 1200,
+          "strokes": 1
+        },
+        "result": "pressed",
+        "clamps": [
+          "K1"
+        ]
+      }
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "workorder-signed",
+      "signoff": {
+        "at": "2026-12-05T17:30:09.110Z",
+        "signer": "压合台值班员（workbench-433）",
+        "verdict": "qualified",
+        "note": "工单一采用件：仅新冲第2格，实装一副跨2刻夹并压合"
+      }
+    }
+  ],
+  "seq": 9
+}

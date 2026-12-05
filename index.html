@@ -2,8 +2,84 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bit Slip</title><link rel="stylesheet" href="style.css"></head>
 <body><main><header><div><h1>Bit Slip</h1><p>Telephone tape reader</p></div><output id="clock"></output></header>
 <div class="surface">
-<section><h2>Source bench</h2><label>Fixture <select id="fixture"><option value="A">Tape A</option><option value="B">Tape B</option><option value="custom">Custom punch</option></select></label><div class="fields"><label>Original punch<input id="master" value="10010101" maxlength="8" inputmode="numeric"></label><label>Loss gate<input id="gate" type="number" min="1" max="8" value="3"></label></div><div class="actions"><button id="mount">Load tape</button><button id="step" class="primary">Advance original clock</button></div><div id="tape" aria-label="Original clock slots"></div><p id="notice" role="status"></p></section>
+<section><h2>Source bench</h2><label>Fixture <select id="fixture"><option value="A">Tape A</option><option value="B">Tape B</option><option value="custom">Custom punch</option></select></label><div class="fields"><label>Original punch<input id="master" value="10010101" maxlength="8" inputmode="numeric"></label><label>Loss gate<input id="gate" type="number" min="1" max="8" value="3"></label></div><div class="actions"><button id="mount">Load tape</button><button id="step" class="primary">Advance original clock</button></div><div class="actions scan-row"><label>Tape code · 扫码<input id="tape-code" value="BSLIP/A/10010101/G3" spellcheck="false" autocomplete="off"></label><button id="scan-code" type="button">扫码载入</button><span id="scan-hint" class="scan-hint" role="status"></span></div><div id="tape" aria-label="Original clock slots"></div><p id="notice" role="status"></p></section>
 <section><h2>Receiver</h2><p id="received" class="readout" aria-live="polite"></p><p id="parity"></p><p id="candidates"></p><ol id="matches"></ol></section>
 <section><h2>Slow readings</h2><div class="actions"><button id="weigh">Read weighted scale</button><button id="copy">Copy next clock tick</button></div><p id="scale"></p><div id="copy-track" aria-label="Clock copy slots"></div><output id="confirmed"></output></section>
 <section><h2>Originals</h2><div class="actions"><button id="archive">Archive current frame</button><select id="view" aria-label="Original to inspect"><option value="current">Current frame</option></select></div><div class="actions"><button id="png">Receiver PNG</button><button id="clock-png">Clock PNG</button><button id="csv">Receiver CSV</button><button id="trace">Clock CSV</button><button id="record">Receiver JSON</button></div><div class="actions"><button id="save">Save shift</button><label class="upload">Open shift<input id="open" type="file" accept=".json"></label></div><div class="actions"><label>Plate type <select id="plate-role"><option value="receive">Receiver</option><option value="clock">Clock</option></select></label><label class="upload">Check original PNG<input id="verify" type="file" accept="image/png"></label></div><p id="audit" role="status"></p></section>
-</div></main><script type="module" src="src/app.mjs"></script></body></html>
+</div>
+<section id="press-bench" class="press-section" aria-labelledby="press-title">
+  <h2 id="press-title">压合台 · Bit Slip A 定位带工作台 <span class="press-tag">两销夹 · 跨 2 / 5 刻 · 最多新冲两孔</span></h2>
+  <p class="press-lead">原 A 带 <code>10010101</code> 的原孔为第 <b>1、4、6、8</b> 格，原档与原带留在旧台只读；这里只在工作复制件上补冲。挡块位置每次实测后再选夹位；两副夹共用一孔即整排装不成。命令行已按 <code>scripts/run-press-jobs.mjs</code> 实际跑完三张件并写出 <code>jobs/</code>，本面板用同一套 <code>src/press.mjs</code> 引擎可复演。</p>
+
+  <div class="press-grid">
+    <div class="press-card">
+      <h3>① 工单与现场挡块</h3>
+      <div class="fields">
+        <label>工单硬线（至少并装副数）
+          <select id="pb-required"><option value="1">1 副（工单 A-01）</option><option value="2">2 副（工单 A-02）</option></select>
+        </label>
+        <label>实测挡孔 <input id="pb-block" type="number" min="1" max="8" value="6"></label>
+        <label>工单编号 <input id="pb-id" value="UI-WO-01" maxlength="24"></label>
+      </div>
+      <div class="actions">
+        <button id="pb-new" type="button" class="primary">新建工单（领 A 工作复制件）</button>
+        <button id="pb-observe" type="button">记录现场挡块</button>
+        <button id="pb-select" type="button">工作台自选合规补法</button>
+        <button id="pb-punch-plan" type="button">按选定方案逐孔冲</button>
+      </div>
+      <p id="pb-wo-status" class="press-status">尚未建单。</p>
+      <div id="pb-plan-table" class="plan-table" aria-label="补法候选表"></div>
+    </div>
+
+    <div class="press-card">
+      <h3>② 八格孔位（点击未开格可手冲）</h3>
+      <div id="pb-holes" class="hole-grid"></div>
+      <div class="hole-legend">
+        <span><i class="h-original"></i>原已开</span>
+        <span><i class="h-closed"></i>原未开</span>
+        <span><i class="h-new"></i>本次新冲</span>
+        <span><i class="h-blocked"></i>挡块</span>
+        <span><i class="h-pin2"></i>跨2刻销位</span>
+        <span><i class="h-pin5"></i>跨5刻销位</span>
+      </div>
+      <div class="actions">
+        <button id="pb-save" type="button">保存工单 JSON（首孔后可存盘再开）</button>
+        <label class="upload">打开工单 JSON<input id="pb-open" type="file" accept=".json,application/json"></label>
+        <button id="pb-readback" type="button">Custom punch 原钟读回</button>
+      </div>
+      <div id="pb-readback-view" class="readback-view"></div>
+    </div>
+
+    <div class="press-card">
+      <h3>③ 一排两销夹（每副独立调跨 2 / 5 刻）</h3>
+      <div id="pb-clamps" class="clamp-rows"></div>
+      <div class="actions">
+        <button id="pb-add-clamp" type="button">＋ 加一副夹</button>
+        <button id="pb-attempt" type="button" class="primary">提交装夹尝试（查孔/挡/共孔）</button>
+        <button id="pb-press" type="button">落销并压合签出</button>
+        <button id="pb-export" type="button">导出已签工单</button>
+      </div>
+      <div id="pb-attempt-result" class="attempt-result" aria-live="polite"></div>
+    </div>
+
+    <div class="press-card">
+      <h3>④ 后道压合机（每次一种固定销距，仍挡第 6 孔，要求两副）</h3>
+      <div class="fields">
+        <label>固定销距
+          <select id="ds-span"><option value="2">跨 2 刻（机台 S2）</option><option value="5">跨 5 刻（机台 S5）</option><option value="missing">销距缺测 · 留待补</option></select>
+        </label>
+        <label>当地挡孔 <input id="ds-block" type="number" min="1" max="8" value="6"></label>
+        <button id="ds-run" type="button" class="primary">独立核验并执行</button>
+      </div>
+      <p class="press-note">核验只依据本面板当前这块带的真孔、当地挡孔与所选固定销距；放行才落销压合，少夹/共孔/挡孔给出退回原因，缺测量转待补。</p>
+      <div id="ds-result" class="ds-result" aria-live="polite"></div>
+      <div id="ds-ledger" class="ds-ledger"></div>
+    </div>
+  </div>
+
+  <div class="press-card press-log-card">
+    <h3>工单审计记录（尝试装夹 → 落销 → 压合 → 签出 / 退回）</h3>
+    <ol id="pb-log" class="audit-log"></ol>
+  </div>
+</section>
+</main><script type="module" src="src/app.mjs"></script><script type="module" src="src/press-app.mjs"></script></body></html>

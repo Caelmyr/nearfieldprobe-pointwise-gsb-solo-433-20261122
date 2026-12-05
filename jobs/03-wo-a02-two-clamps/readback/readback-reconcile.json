@@ -1,0 +1,50 @@
+{
+  "schema": "bit-slip-custom-readback@1",
+  "specimenId": "SPEC-A3-WO2-P23",
+  "label": "工单二两副签出件 P={2,3}",
+  "workOrderDir": "03-wo-a02-two-clamps",
+  "runAt": "2026-12-05T17:30:09.110Z",
+  "fixture": "原台 Custom punch（index.html 中 Fixture=custom）",
+  "master": "11110101",
+  "passes": {
+    "pass1OriginalClockGate3": {
+      "png": "03-wo-a02-two-clamps/readback/pass1-gate3-clock.png",
+      "csv": "03-wo-a02-two-clamps/readback/pass1-gate3-clock-trace.csv",
+      "verdict": "Native plate agrees with the selected recording."
+    },
+    "pass2AnotherPassGate7": {
+      "png": "03-wo-a02-two-clamps/readback/pass2-gate7-clock.png",
+      "csv": "03-wo-a02-two-clamps/readback/pass2-gate7-clock-trace.csv",
+      "verdict": "Native plate agrees with the selected recording."
+    }
+  },
+  "reconcile": {
+    "missedCell": 3,
+    "originalGate": 3,
+    "secondPassGate": 7,
+    "pass1MissedSamples": [
+      3
+    ],
+    "pass2MissedSamples": [
+      7
+    ],
+    "missedCellRead": {
+      "pass1Sample": null,
+      "pass2Sample": "1",
+      "actualPatternBit": "1",
+      "truthfulSecondPass": true
+    },
+    "unionConfirmedPattern": "11110101",
+    "actualMaster": "11110101",
+    "reconciles": true,
+    "confirmedHoles": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ]
+  },
+  "oldBenchVerify": "在 index.html 的 Originals 区选择 Plate type=Clock，用 Check original PNG 上传 pass1-gate3-clock.png 即显示 Native plate agrees"
+}

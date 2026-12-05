@@ -1,0 +1,11 @@
+{
+  "plate": "clock",
+  "width": 10,
+  "height": 3,
+  "master": "11110101",
+  "gate": 3,
+  "generatedBy": "src/plate.mjs clockPlate + src/png.mjs encoder",
+  "inspectVerdict": "Native plate agrees with the selected recording.",
+  "roundTripPixelsMatch": true,
+  "checkedAt": "2026-12-05T17:30:09.110Z"
+}

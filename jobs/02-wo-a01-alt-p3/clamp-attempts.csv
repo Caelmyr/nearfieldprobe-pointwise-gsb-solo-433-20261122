@@ -1,0 +1,3 @@
+attempt,label,verdict,codes,shared_holes,block,at
+1,"两副夹抢第3孔：C2 跨2刻 (1,3) 与 C5 跨5刻 (3,8) 同用新孔3",rejected,"SHARED_HOLE","3",6,2026-12-05T17:30:09.110Z
+2,"复验实装：只下跨5刻夹 C5，销位第3(新冲)-第8(原孔)",accepted,"","",6,2026-12-05T17:30:09.110Z

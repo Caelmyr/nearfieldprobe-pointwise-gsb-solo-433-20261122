@@ -1,0 +1,160 @@
+{
+  "schema": "bit-slip-press@1",
+  "id": "WO-A-02",
+  "title": "工单二（硬线）：同一 A 原带领新复制件，至少两副夹同时到位，最多新冲两孔",
+  "kind": "handoff-source",
+  "shift": "gsb_solo_433_2",
+  "operator": "压合台工作台",
+  "createdAt": "2026-12-05T17:30:09.110Z",
+  "stage": "punched",
+  "source": {
+    "tapeId": "A",
+    "code": "BSLIP/A/10010101/G3",
+    "master": "10010101",
+    "gate": 3,
+    "originNote": "真 A 带：原台沿原钟实扫，原带留存只读",
+    "originalShiftFile": "jobs/00-original-A/shift-A.json"
+  },
+  "copy": {
+    "copyId": "WO-A-02-WORK-COPY",
+    "parentTapeId": "A",
+    "master": "11010101",
+    "punches": [
+      2
+    ],
+    "status": "punched-working-copy"
+  },
+  "requirement": {
+    "minConcurrent": 2,
+    "block": 6,
+    "maxPunches": 2,
+    "mixedSpans": true
+  },
+  "observation": {
+    "block": 6,
+    "at": "2026-12-05T17:30:09.110Z",
+    "source": "压合台现场挡块实测：第 6 孔仍被挡",
+    "note": null
+  },
+  "selection": {
+    "punches": [
+      2,
+      3
+    ],
+    "master": "11110101",
+    "punchCount": 2,
+    "atBlockCapacity": 2,
+    "worstCapacity": 2,
+    "worstBlocks": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "decidedBy": "press-workbench-selector",
+    "policy": null,
+    "note": null
+  },
+  "punchLog": [
+    {
+      "cell": 2,
+      "at": "2026-12-05T17:30:09.110Z",
+      "beforeBit": "0",
+      "afterBit": "1",
+      "masterBefore": "10010101",
+      "masterAfter": "11010101",
+      "openHoles": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "closedCells": [
+        3,
+        5,
+        7
+      ],
+      "inSelectedPlan": true,
+      "method": "冲孔后按八位图样独立重算孔位"
+    }
+  ],
+  "attempts": [],
+  "install": null,
+  "press": null,
+  "signoff": null,
+  "resume": null,
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-05T17:30:09.147Z",
+      "kind": "block-observed",
+      "observation": {
+        "block": 6,
+        "at": "2026-12-05T17:30:09.110Z",
+        "source": "压合台现场挡块实测：第 6 孔仍被挡",
+        "note": null
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "plan-selected",
+      "punches": [
+        2,
+        3
+      ],
+      "master": "11110101",
+      "atBlockCapacity": 2,
+      "worstCapacity": 2
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-05T17:30:09.147Z",
+      "kind": "hole-punched",
+      "inspection": {
+        "cell": 2,
+        "at": "2026-12-05T17:30:09.110Z",
+        "beforeBit": "0",
+        "afterBit": "1",
+        "masterBefore": "10010101",
+        "masterAfter": "11010101",
+        "openHoles": [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        "closedCells": [
+          3,
+          5,
+          7
+        ],
+        "inSelectedPlan": true,
+        "method": "冲孔后按八位图样独立重算孔位"
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-05T17:30:09.110Z",
+      "kind": "hole-inspected",
+      "cell": 2,
+      "openHoles": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "closedCells": [
+        3,
+        5,
+        7
+      ]
+    }
+  ],
+  "seq": 4
+}

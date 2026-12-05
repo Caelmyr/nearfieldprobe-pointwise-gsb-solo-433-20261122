@@ -1,0 +1,278 @@
+{
+  "schema": "bit-slip@1",
+  "current": {
+    "master": "10010101",
+    "gate": 3,
+    "clock": 8,
+    "received": "1010101",
+    "events": [
+      {
+        "clock": 1,
+        "sample": "1",
+        "received": "1"
+      },
+      {
+        "clock": 2,
+        "sample": "0",
+        "received": "10"
+      },
+      {
+        "clock": 3,
+        "sample": null,
+        "received": "10"
+      },
+      {
+        "clock": 4,
+        "sample": "1",
+        "received": "101"
+      },
+      {
+        "clock": 5,
+        "sample": "0",
+        "received": "1010"
+      },
+      {
+        "clock": 6,
+        "sample": "1",
+        "received": "10101"
+      },
+      {
+        "clock": 7,
+        "sample": "0",
+        "received": "101010"
+      },
+      {
+        "clock": 8,
+        "sample": "1",
+        "received": "1010101"
+      }
+    ],
+    "readout": 1,
+    "copies": [
+      "1",
+      "0",
+      null,
+      "1",
+      "0",
+      "1",
+      "0",
+      "1"
+    ]
+  },
+  "archive": [
+    {
+      "master": "10010101",
+      "gate": 3,
+      "clock": 8,
+      "received": "1010101",
+      "events": [
+        {
+          "clock": 1,
+          "sample": "1",
+          "received": "1"
+        },
+        {
+          "clock": 2,
+          "sample": "0",
+          "received": "10"
+        },
+        {
+          "clock": 3,
+          "sample": null,
+          "received": "10"
+        },
+        {
+          "clock": 4,
+          "sample": "1",
+          "received": "101"
+        },
+        {
+          "clock": 5,
+          "sample": "0",
+          "received": "1010"
+        },
+        {
+          "clock": 6,
+          "sample": "1",
+          "received": "10101"
+        },
+        {
+          "clock": 7,
+          "sample": "0",
+          "received": "101010"
+        },
+        {
+          "clock": 8,
+          "sample": "1",
+          "received": "1010101"
+        }
+      ],
+      "readout": null,
+      "copies": []
+    },
+    {
+      "master": "10010101",
+      "gate": 3,
+      "clock": 8,
+      "received": "1010101",
+      "events": [
+        {
+          "clock": 1,
+          "sample": "1",
+          "received": "1"
+        },
+        {
+          "clock": 2,
+          "sample": "0",
+          "received": "10"
+        },
+        {
+          "clock": 3,
+          "sample": null,
+          "received": "10"
+        },
+        {
+          "clock": 4,
+          "sample": "1",
+          "received": "101"
+        },
+        {
+          "clock": 5,
+          "sample": "0",
+          "received": "1010"
+        },
+        {
+          "clock": 6,
+          "sample": "1",
+          "received": "10101"
+        },
+        {
+          "clock": 7,
+          "sample": "0",
+          "received": "101010"
+        },
+        {
+          "clock": 8,
+          "sample": "1",
+          "received": "1010101"
+        }
+      ],
+      "readout": 1,
+      "copies": []
+    },
+    {
+      "master": "10010101",
+      "gate": 3,
+      "clock": 8,
+      "received": "1010101",
+      "events": [
+        {
+          "clock": 1,
+          "sample": "1",
+          "received": "1"
+        },
+        {
+          "clock": 2,
+          "sample": "0",
+          "received": "10"
+        },
+        {
+          "clock": 3,
+          "sample": null,
+          "received": "10"
+        },
+        {
+          "clock": 4,
+          "sample": "1",
+          "received": "101"
+        },
+        {
+          "clock": 5,
+          "sample": "0",
+          "received": "1010"
+        },
+        {
+          "clock": 6,
+          "sample": "1",
+          "received": "10101"
+        },
+        {
+          "clock": 7,
+          "sample": "0",
+          "received": "101010"
+        },
+        {
+          "clock": 8,
+          "sample": "1",
+          "received": "1010101"
+        }
+      ],
+      "readout": 1,
+      "copies": [
+        "1",
+        "0",
+        null,
+        "1"
+      ]
+    },
+    {
+      "master": "10010101",
+      "gate": 3,
+      "clock": 8,
+      "received": "1010101",
+      "events": [
+        {
+          "clock": 1,
+          "sample": "1",
+          "received": "1"
+        },
+        {
+          "clock": 2,
+          "sample": "0",
+          "received": "10"
+        },
+        {
+          "clock": 3,
+          "sample": null,
+          "received": "10"
+        },
+        {
+          "clock": 4,
+          "sample": "1",
+          "received": "101"
+        },
+        {
+          "clock": 5,
+          "sample": "0",
+          "received": "1010"
+        },
+        {
+          "clock": 6,
+          "sample": "1",
+          "received": "10101"
+        },
+        {
+          "clock": 7,
+          "sample": "0",
+          "received": "101010"
+        },
+        {
+          "clock": 8,
+          "sample": "1",
+          "received": "1010101"
+        }
+      ],
+      "readout": 1,
+      "copies": [
+        "1",
+        "0",
+        null,
+        "1",
+        "0",
+        "1",
+        "0",
+        "1"
+      ]
+    }
+  ]
+}

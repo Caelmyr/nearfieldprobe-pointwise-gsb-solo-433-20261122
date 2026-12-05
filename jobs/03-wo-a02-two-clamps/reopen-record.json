@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-05T17:30:09.110Z",
+  "checkpoint": "03-wo-a02-two-clamps/checkpoints/01-after-first-punch-cell-2.json",
+  "checkpointSha256": "b99e3ecaeba33e061730f67e87b837062304e917b4efc6962933007351aa7230",
+  "parse": "parseWorkOrder 通过：图样=A+已记录冲孔",
+  "punchesAtReopen": [
+    2
+  ],
+  "masterAtReopen": "11010101",
+  "holesAtReopen": [
+    1,
+    2,
+    4,
+    6,
+    8
+  ],
+  "resumedFrom": "第1个新孔（第2格）已冲并保存；剩余：冲第3格→装夹→压合→签出",
+  "eventsAtReopen": 5
+}

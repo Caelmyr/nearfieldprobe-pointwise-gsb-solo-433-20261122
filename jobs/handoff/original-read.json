@@ -1,0 +1,97 @@
+{
+  "schema": "bit-slip-original-read@1",
+  "tape": {
+    "tapeId": "A",
+    "code": "BSLIP/A/10010101/G3",
+    "master": "10010101",
+    "gate": 3,
+    "shift": "gsb_solo_433_2",
+    "note": "真 A 带：原台沿原钟实扫，原带留存只读"
+  },
+  "runAt": "2026-12-05T17:30:09.110Z",
+  "scanPath": "src/tape.mjs mount/step over the original clock (8 ticks)",
+  "events": [
+    {
+      "clock": 1,
+      "sample": "1",
+      "received": "1"
+    },
+    {
+      "clock": 2,
+      "sample": "0",
+      "received": "10"
+    },
+    {
+      "clock": 3,
+      "sample": null,
+      "received": "10"
+    },
+    {
+      "clock": 4,
+      "sample": "1",
+      "received": "101"
+    },
+    {
+      "clock": 5,
+      "sample": "0",
+      "received": "1010"
+    },
+    {
+      "clock": 6,
+      "sample": "1",
+      "received": "10101"
+    },
+    {
+      "clock": 7,
+      "sample": "0",
+      "received": "101010"
+    },
+    {
+      "clock": 8,
+      "sample": "1",
+      "received": "1010101"
+    }
+  ],
+  "received": "1010101",
+  "readout": 1,
+  "modulusCrossCheck": 1,
+  "clockCopy": [
+    "1",
+    "0",
+    null,
+    "1",
+    "0",
+    "1",
+    "0",
+    "1"
+  ],
+  "confirmedMissClock": 3,
+  "holes": {
+    "convention": "pattern bit '1' = cell physically punched open; '0' = closed",
+    "open": [
+      1,
+      4,
+      6,
+      8
+    ],
+    "closed": [
+      2,
+      3,
+      5,
+      7
+    ]
+  },
+  "plateChecks": {
+    "clock": "Native plate agrees with the selected recording.",
+    "receiver": "Native plate agrees with the selected recording."
+  },
+  "shiftReplay": "session.load(save()) reproduces current state and all archived frames",
+  "files": {
+    "shift": "00-original-A/shift-A.json",
+    "clockCsv": "00-original-A/clock-trace.csv",
+    "receiverCsv": "00-original-A/receiver.csv",
+    "clockPng": "00-original-A/clock.png",
+    "receiverPng": "00-original-A/receiver.png",
+    "tapeCode": "00-original-A/tape-code.txt"
+  }
+}

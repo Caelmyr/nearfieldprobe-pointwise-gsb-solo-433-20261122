@@ -1,0 +1,79 @@
+{
+  "schema": "bit-slip-handoff@1",
+  "createdAt": "2026-12-05T17:30:09.110Z",
+  "from": "压合台工作台（phase 1 runner）",
+  "to": "后道压合机（scripts/run-downstream.mjs）",
+  "tape": {
+    "copyId": "WO-A-02-WORK-COPY",
+    "master": "11110101",
+    "holes": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "punches": [
+      2,
+      3
+    ]
+  },
+  "siteCondition": {
+    "blockedHole": 6,
+    "blockSource": "现场挡块实测第6孔"
+  },
+  "downstreamBrief": {
+    "requiredConcurrent": 2,
+    "fixedSpansToTry": [
+      2,
+      5
+    ],
+    "rule": "每次只配一种固定销距；独立依据当地挡孔、销距实测与本带真孔核验；能装则落销压合，少夹或共孔退回；测量缺项留待补"
+  },
+  "items": [
+    {
+      "from": "00-original-A/original-read.json",
+      "rel": "handoff/original-read.json",
+      "role": "原件实读",
+      "sha256": "4bf4a3fa4a5fd77ead476335607f68afc0b082c252667cb742edc8fe50937a1f",
+      "bytes": 1946
+    },
+    {
+      "from": "00-original-A/shift-A.json",
+      "rel": "handoff/original-shift-A.json",
+      "role": "原班 shift（旧台可开）",
+      "sha256": "e0f1af8067a2722eadc25b97cce5c620aac79d3643e7b5cf806b2f749b686890",
+      "bytes": 4950
+    },
+    {
+      "from": "00-original-A/clock.png",
+      "rel": "handoff/original-clock.png",
+      "role": "原钟时钟板原图",
+      "sha256": "7891f1ba93ee20b9abaf0b4fc412a6cb7fad86a13c1e0afcf50478b5127f278d",
+      "bytes": 101
+    },
+    {
+      "from": "03-wo-a02-two-clamps/workorder.json",
+      "rel": "handoff/WO-A-02-workorder.json",
+      "role": "两副签出工单",
+      "sha256": "912b0d29ab81d008b382fd314fca3034b0d7f6850bd2ffe67ff47688fee59602",
+      "bytes": 9954
+    },
+    {
+      "from": "03-wo-a02-two-clamps/copy-A2.json",
+      "rel": "handoff/copy-A2.json",
+      "role": "已冲工作复制件孔图",
+      "sha256": "de2584cf1c90e88b42ea18293e855410e73a47783fb1b3b2fbfdff7e536b5c91",
+      "bytes": 557
+    },
+    {
+      "from": "03-wo-a02-two-clamps/readback/readback-reconcile.json",
+      "rel": "handoff/WO-A-02-readback-reconcile.json",
+      "role": "Custom punch 读回对账",
+      "sha256": "83ce872e116ee40dffddb59da63b248c34db63a45baab8be7d40639575d79995",
+      "bytes": 1487
+    }
+  ],
+  "immutability": "后道只写 jobs/downstream/，不得覆盖任何已压合工单或试件"
+}
